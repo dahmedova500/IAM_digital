@@ -5,126 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Кейс IAM. design bureau." />
     <title>Кейс — IAM. design bureau</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=6" />
-    <link rel="stylesheet" href="css/home.css?v=6" />
+    <link rel="stylesheet" href="css/design-system.css?v=11" />
+    <link rel="stylesheet" href="css/home.css?v=11" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header class="site-header">
-      <div class="container site-header__inner">
-        <a class="logo" href="index.html" aria-label="IAM. design bureau — на главную">
-          <img src="assets/logo.png" alt="IAM. design bureau" width="388" height="152" />
-        </a>
-        <nav class="nav-desktop" aria-label="Основное меню">
-          <a href="services.html">Услуги</a>
-          <a href="works.html" aria-current="page">Работы</a>
-          <a href="process.html">Как мы работаем</a>
-          <a href="pricing.html">Стоимость</a>
-          <a href="about.html">О бюро</a>
-        </nav>
-        <a class="btn header-cta" href="contact.html">Обсудить проект <span class="btn__arrow" aria-hidden="true">↗</span></a>
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
-    </header>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
-      <a href="services.html">Услуги</a>
-      <a href="works.html" aria-current="page">Работы</a>
-      <a href="process.html">Как мы работаем</a>
-      <a href="pricing.html">Стоимость</a>
-      <a href="about.html">О бюро</a>
-      <a href="faq.html">Вопросы и ответы</a>
-      <a href="contact.html">Контакты</a>
-      <a class="btn btn--solid" href="contact.html">Обсудить проект <span class="btn__arrow" aria-hidden="true">↗</span></a>
-    </nav>
+    <header data-chrome="header" data-active="works"></header>
     <main id="main">
 
-      <section class="page-hero">
-        <div class="container">
-          <p class="meta-paren">(Кейс)</p>
-          <h1 class="display h1 page-hero__title">[ЗАМЕНИТЬ] название</h1>
-          <p class="page-hero__lead">[ЗАМЕНИТЬ] ниша · что делали · срок</p>
+      <section class="page-hero"><div class="container" data-appear>
+        <p class="eyebrow">(Кейс)</p><h1 class="display h1 page-hero__title">[ЗАМЕНИТЬ] название</h1>
+        <p class="page-hero__lead">[ЗАМЕНИТЬ] ниша · что делали · срок</p>
+      </div></section>
+      <section class="section section--pad-m"><div class="container split-page" data-appear>
+        <div>
+          <div class="content-block"><h2 class="content-block__title">Задача</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
+          <div class="content-block"><h2 class="content-block__title">Решение</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
+          <div class="content-block"><h2 class="content-block__title">Результат</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
+          <div class="content-block"><h2 class="content-block__title">Отзыв</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
         </div>
-      </section>
-      <section class="section section--tight">
-        <div class="container split-page">
-          <div>
-            <div class="content-block">
-              <h2 class="content-block__title">Задача</h2>
-              <p class="lead">[ЗАМЕНИТЬ]</p>
-            </div>
-            <div class="content-block">
-              <h2 class="content-block__title">Решение</h2>
-              <p class="lead">[ЗАМЕНИТЬ]</p>
-            </div>
-            <div class="content-block">
-              <h2 class="content-block__title">Результат</h2>
-              <p class="lead">[ЗАМЕНИТЬ]</p>
-            </div>
-            <div class="content-block">
-              <h2 class="content-block__title">Отзыв</h2>
-              <p class="lead">[ЗАМЕНИТЬ]</p>
-            </div>
-          </div>
-          <div class="photo aspect-45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-        </div>
-      </section>
-      <section class="section section--tight">
-        <div class="container" style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between">
-          <a class="btn" href="works.html">Все работы <span class="btn__arrow" aria-hidden="true">↗</span></a>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </section>
+        <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
+      </div></section>
+      <section class="section section--pad-s"><div class="container actions">
+        <a class="btn" href="works.html">Все работы</a>
+        <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
+      </div></section>
 
     </main>
-
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer__grid">
-          <div class="footer__brand">
-            <a class="logo" href="index.html" aria-label="IAM. design bureau">
-              <img src="assets/logo.png" alt="IAM. design bureau" width="388" height="152" />
-            </a>
-            <p>Создаём визуал, который работает на образ вашего бренда</p>
-          </div>
-          <div>
-            <p class="footer__label">Меню</p>
-            <nav class="footer__links" aria-label="Меню в подвале">
-              <a href="services.html">Услуги</a>
-              <a href="works.html">Работы</a>
-              <a href="process.html">Как мы работаем</a>
-              <a href="pricing.html">Стоимость</a>
-              <a href="about.html">О бюро</a>
-              <a href="faq.html">Вопросы и ответы</a>
-              <a href="contact.html">Контакты и бриф</a>
-            </nav>
-          </div>
-          <div>
-            <p class="footer__label">Контакты</p>
-            <div class="footer__contacts">
-              <a href="https://www.instagram.com/iamdsgn_/" target="_blank" rel="noopener noreferrer">Instagram @iamdsgn_</a>
-              <span>[ЗАМЕНИТЬ] мессенджер</span>
-              <span>[ЗАМЕНИТЬ] e-mail</span>
-            </div>
-          </div>
-        </div>
-        <div class="footer__bottom">
-          <p class="footer__copy">
-            © 2026 IAM. design bureau
-            <span aria-hidden="true"> · </span>
-            <a href="contact.html">Политика конфиденциальности [ЗАМЕНИТЬ]</a>
-          </p>
-          <a class="btn" href="contact.html">Заполнить бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </footer>
-    <a class="btn float-brief" href="contact.html">Бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
-
-    <script src="js/main.js" defer></script>
+    <footer data-chrome="footer"></footer>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/polish.js" defer></script>
   </body>
 </html>

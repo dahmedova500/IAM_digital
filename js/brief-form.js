@@ -4,6 +4,13 @@
   if (!form || !success) return;
 
   const fields = Array.from(form.querySelectorAll("[data-required]"));
+  const messages = {
+    name: "Как к вам обращаться?",
+    instagram: "Нужен ник в Instagram",
+    sphere: "Укажите сферу",
+    need: "Выберите, что нужно",
+    contact: "Куда написать?",
+  };
 
   const clearErrors = () => {
     fields.forEach((field) => {
@@ -18,13 +25,13 @@
     fields.forEach((field) => {
       const value = String(field.value || "").trim();
       const wrap = field.closest(".form-field");
-      let invalid = !value;
-      if (field.type === "email" && value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-        invalid = true;
-      }
-      if (invalid) {
+      if (!value) {
         ok = false;
-        if (wrap) wrap.classList.add("is-invalid");
+        if (wrap) {
+          wrap.classList.add("is-invalid");
+          const err = wrap.querySelector(".form-error");
+          if (err && messages[field.name]) err.textContent = messages[field.name];
+        }
       }
     });
     return ok;
@@ -37,8 +44,6 @@
       if (first) first.focus();
       return;
     }
-
-    // Заглушка отправки — без бэкенда
     form.hidden = true;
     success.classList.add("is-visible");
     success.focus();
@@ -46,6 +51,10 @@
 
   fields.forEach((field) => {
     field.addEventListener("input", () => {
+      const wrap = field.closest(".form-field");
+      if (wrap) wrap.classList.remove("is-invalid");
+    });
+    field.addEventListener("change", () => {
       const wrap = field.closest(".form-field");
       if (wrap) wrap.classList.remove("is-invalid");
     });

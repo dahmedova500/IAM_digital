@@ -3,87 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="IAM. design bureau — визуальное оформление Instagram с нуля для экспертов. Концепция, профиль и контент."
-    />
+    <meta name="description" content="IAM. design bureau — визуальное оформление Instagram с нуля для экспертов." />
     <title>IAM. design bureau — Instagram, который отражает ваш уровень</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="css/design-system.css?v=7" />
-    <link rel="stylesheet" href="css/home.css?v=7" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/design-system.css?v=11" />
+    <link rel="stylesheet" href="css/home.css?v=11" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-
-    <header class="site-header">
-      <div class="container site-header__inner">
-        <a class="logo" href="index.html" aria-label="IAM. design bureau — на главную">
-          <img src="assets/logo.png" alt="IAM. design bureau" width="388" height="152" />
-        </a>
-
-        <nav class="nav-desktop" aria-label="Основное меню">
-          <a href="services.html">Услуги</a>
-          <a href="works.html">Работы</a>
-          <a href="process.html">Как мы работаем</a>
-          <a href="pricing.html">Стоимость</a>
-          <a href="about.html">О бюро</a>
-        </nav>
-
-        <a class="btn header-cta" href="contact.html">Обсудить проект <span class="btn__arrow" aria-hidden="true">↗</span></a>
-
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
-    </header>
-
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильное меню">
-      <a href="services.html">Услуги</a>
-      <a href="works.html">Работы</a>
-      <a href="process.html">Как мы работаем</a>
-      <a href="pricing.html">Стоимость</a>
-      <a href="about.html">О бюро</a>
-      <a href="faq.html">Вопросы и ответы</a>
-      <a href="contact.html">Контакты</a>
-      <a class="btn btn--solid" href="contact.html">Обсудить проект <span class="btn__arrow" aria-hidden="true">↗</span></a>
-    </nav>
-
+    <header data-chrome="header" data-active=""></header>
     <main id="main">
+
       <section class="hero">
         <div class="container hero__grid">
-          <div class="hero__copy">
+          <div class="hero__copy" data-appear="fast">
             <div class="hero__corners">
-              <span class="meta-paren">(Дизайн-бюро)</span>
-              <span class="meta-paren">Instagram с нуля</span>
+              <span class="eyebrow">(Дизайн-бюро)</span>
+              <span class="eyebrow">Instagram с нуля</span>
               <span class="status"><span class="status__dot" aria-hidden="true"></span> Принимаем проекты</span>
             </div>
             <h1 class="display h1 text-dual hero__title">
               <span class="is-dim">Instagram,</span> который отражает ваш профессиональный уровень
             </h1>
             <p class="hero__lead">Разрабатываем визуальное оформление профиля с нуля</p>
-            <div class="btn-row">
-              <a class="btn btn--solid" href="contact.html">Заполнить бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
-              <a class="btn" href="works.html">Смотреть работы <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            <div class="actions">
+              <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
+              <a class="btn" href="works.html">Смотреть работы</a>
             </div>
           </div>
-
-          <div class="hero__visual">
+          <div class="hero__visual" data-appear="slow">
             <span class="ghost-num hero__ghost" aria-hidden="true">01</span>
-            <div class="photo aspect-45">
+            <div class="photo photo--45">
               <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]<br />mockup профиля</span>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container manifesto-wrap">
+      <section class="section section--pad-l">
+        <div class="container manifesto-wrap" data-appear>
           <p class="manifesto" data-manifesto>
             <span class="word">Не</span>
             <span class="word">просто</span>
@@ -99,227 +61,146 @@
         </div>
       </section>
 
-      <section class="section section--cream">
+      <section class="section section--cream section--pad-m">
         <div class="container">
-          <div class="section-head">
+          <div class="section__head" data-appear>
             <div>
-              <p class="meta-paren">(Задача)</p>
-              <h2 class="display h2" style="margin-top: 0.75rem">Что даёт оформление</h2>
+              <p class="eyebrow">(Задача)</p>
+              <h2 class="display h2">Что даёт оформление</h2>
             </div>
           </div>
-          <div class="task-grid">
-            <article class="task-item">
-              <p class="task-item__num">01</p>
-              <p class="task-item__text">Формирует профессиональное впечатление о специалисте</p>
-            </article>
-            <article class="task-item">
-              <p class="task-item__num">02</p>
-              <p class="task-item__text">Выстраивает доверие потенциальных клиентов</p>
-            </article>
-            <article class="task-item">
-              <p class="task-item__num">03</p>
-              <p class="task-item__text">Эстетично презентует услуги и процедуры</p>
-            </article>
-            <article class="task-item">
-              <p class="task-item__num">04</p>
-              <p class="task-item__text">Создаёт узнаваемый и целостный образ страницы</p>
-            </article>
+          <div class="task-grid" data-appear="slow">
+            <article class="task-item"><p class="task-item__num">01</p><p class="task-item__text">Формирует профессиональное впечатление о специалисте</p></article>
+            <article class="task-item"><p class="task-item__num">02</p><p class="task-item__text">Выстраивает доверие потенциальных клиентов</p></article>
+            <article class="task-item"><p class="task-item__num">03</p><p class="task-item__text">Эстетично презентует услуги и процедуры</p></article>
+            <article class="task-item"><p class="task-item__num">04</p><p class="task-item__text">Создаёт узнаваемый и целостный образ страницы</p></article>
           </div>
         </div>
       </section>
 
-      <section class="section section--offwhite">
+      <section class="section section--offwhite section--pad-xl">
         <div class="container">
-          <div class="section-head">
+          <div class="section__head" data-appear>
             <div>
               <p class="section-num">01 / 04</p>
-              <h2 class="display h2" style="margin-top: 0.75rem">Что входит в работу</h2>
+              <h2 class="display h2">Что входит в работу</h2>
             </div>
           </div>
-
-          <div class="split">
+          <div class="split" data-appear>
             <div class="split__media">
               <span class="ghost-num split__ghost ghost-num--fill" aria-hidden="true">01</span>
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
+              <div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="meta">(Анализ)</p>
-              <h3 class="h3" style="margin-top: 0.75rem">Анализ и подготовка</h3>
-              <p class="lead" style="margin: 1rem 0 1.5rem">
-                Подробный бриф. Изучение направления и целевой аудитории. Определение визуального
-                позиционирования. Подбор референсов.
-              </p>
-              <a class="btn" href="services-instagram.html">Подробнее <span class="btn__arrow" aria-hidden="true">↗</span></a>
+              <p class="eyebrow">(Анализ)</p>
+              <h3 class="h3">Анализ и подготовка</h3>
+              <p class="lead">Подробный бриф. Изучение направления и целевой аудитории. Определение визуального позиционирования. Подбор референсов.</p>
+              <a class="btn" href="services-instagram.html">Что входит в оформление</a>
             </div>
           </div>
-
-          <div class="split split--flip">
+          <div class="split split--flip" data-appear="slow">
             <div class="split__media">
               <span class="ghost-num split__ghost" aria-hidden="true">02</span>
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
+              <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="meta">(Профиль)</p>
-              <h3 class="h3" style="margin-top: 0.75rem">Оформление профиля</h3>
-              <p class="lead" style="margin: 1rem 0 1.5rem">
-                Разработка аватарки. Оформление шапки профиля. До 6 обложек актуальных Stories.
-              </p>
-              <a class="btn" href="services-instagram.html">Подробнее <span class="btn__arrow" aria-hidden="true">↗</span></a>
+              <p class="eyebrow">(Профиль)</p>
+              <h3 class="h3">Оформление профиля</h3>
+              <p class="lead">Разработка аватарки. Оформление шапки профиля. До 6 обложек актуальных Stories.</p>
+              <a class="btn" href="services-instagram.html">Смотреть состав</a>
             </div>
           </div>
-
-          <div class="split">
+          <div class="split" data-appear>
             <div class="split__media">
               <span class="ghost-num split__ghost ghost-num--fill" aria-hidden="true">03</span>
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
+              <div class="photo photo--11"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="meta">(Концепция)</p>
-              <h3 class="h3" style="margin-top: 0.75rem">Визуальная концепция</h3>
-              <p class="lead" style="margin: 1rem 0 1.5rem">
-                Цветовая палитра. Типографика. Графические элементы. Единая стилистика профиля.
-              </p>
-              <a class="btn" href="services-instagram.html">Подробнее <span class="btn__arrow" aria-hidden="true">↗</span></a>
+              <p class="eyebrow">(Концепция)</p>
+              <h3 class="h3">Визуальная концепция</h3>
+              <p class="lead">Цветовая палитра. Типографика. Графические элементы. Единая стилистика профиля.</p>
+              <a class="btn" href="services-instagram.html">Перейти к услуге</a>
             </div>
           </div>
-
-          <div class="split split--flip">
+          <div class="split split--flip" data-appear="fast">
             <div class="split__media">
               <span class="ghost-num split__ghost" aria-hidden="true">04</span>
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
+              <div class="photo photo--wide"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="meta">(Контент)</p>
-              <h3 class="h3" style="margin-top: 0.75rem">Дизайн контента</h3>
-              <p class="lead" style="margin: 1rem 0 1.5rem">
-                Визуал первых 9 публикаций. Обложки Reels. 3 шаблона Stories.
-              </p>
-              <a class="btn" href="services-instagram.html">Подробнее <span class="btn__arrow" aria-hidden="true">↗</span></a>
+              <p class="eyebrow">(Контент)</p>
+              <h3 class="h3">Дизайн контента</h3>
+              <p class="lead">Визуал первых 9 публикаций. Обложки Reels. 3 шаблона Stories.</p>
+              <a class="btn" href="services-instagram.html">Смотреть состав</a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section">
+      <section class="section section--pad-m">
         <div class="container">
-          <div class="section-head">
+          <div class="section__head" data-appear>
             <div>
-              <p class="meta-paren">(Работы)</p>
-              <h2 class="display h2" style="margin-top: 0.75rem">Визуальный подход в проектах</h2>
+              <p class="eyebrow">(Работы)</p>
+              <h2 class="display h2">Визуальный подход в проектах</h2>
             </div>
             <p class="lead">Примеры визуального стиля</p>
           </div>
-
-          <div class="works-row">
+          <div class="works-row" data-appear="slow">
             <a class="work-card" href="work-case.html">
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
-              <h3 class="work-card__title">[ЗАМЕНИТЬ] название</h3>
+              <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
+              <h3 class="work-card__title">[ЗАМЕНИТЬ] название проекта</h3>
               <p class="work-card__meta">[ЗАМЕНИТЬ] ниша</p>
             </a>
             <a class="work-card" href="work-case.html">
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
-              <h3 class="work-card__title">[ЗАМЕНИТЬ] название</h3>
-              <p class="work-card__meta">[ЗАМЕНИТЬ] ниша</p>
+              <div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
+              <h3 class="work-card__title">[ЗАМЕНИТЬ] короткое имя</h3>
+              <p class="work-card__meta">[ЗАМЕНИТЬ] ниша · тип работы</p>
             </a>
             <a class="work-card" href="work-case.html">
-              <div class="photo aspect-45">
-                <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span>
-              </div>
-              <h3 class="work-card__title">[ЗАМЕНИТЬ] название</h3>
-              <p class="work-card__meta">[ЗАМЕНИТЬ] ниша</p>
+              <div class="photo photo--11"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
+              <h3 class="work-card__title">[ЗАМЕНИТЬ] ещё один кейс</h3>
+              <p class="work-card__meta">[ЗАМЕНИТЬ]</p>
             </a>
           </div>
-
-          <div class="section-actions">
-            <a class="btn" href="works.html">Все работы <span class="btn__arrow" aria-hidden="true">↗</span></a>
+          <div class="section-actions" data-appear>
+            <a class="btn" href="works.html">Все работы</a>
           </div>
         </div>
       </section>
 
-      <section class="section section--cream">
+      <section class="section section--cream section--pad-l">
         <div class="container">
-          <div class="section-head">
+          <div class="section__head" data-appear>
             <div>
-              <p class="meta-paren">(Процесс)</p>
-              <h2 class="display h2" style="margin-top: 0.75rem">От идеи до готового профиля</h2>
+              <p class="eyebrow">(Процесс)</p>
+              <h2 class="display h2">От идеи до готового профиля</h2>
             </div>
           </div>
-
-          <div class="process-rows">
-            <div class="process-row">
-              <span class="process-row__num">01</span>
-              <div>
-                <p class="process-row__title">Брифинг</p>
-                <p class="process-row__text">Знакомство с проектом, задачами и пожеланиями.</p>
-              </div>
-            </div>
-            <div class="process-row">
-              <span class="process-row__num">02</span>
-              <div>
-                <p class="process-row__title">Анализ</p>
-                <p class="process-row__text">Изучение направления и подбор референсов.</p>
-              </div>
-            </div>
-            <div class="process-row">
-              <span class="process-row__num">03</span>
-              <div>
-                <p class="process-row__title">Концепция</p>
-                <p class="process-row__text">Разработка визуального направления.</p>
-              </div>
-            </div>
-            <div class="process-row">
-              <span class="process-row__num">04</span>
-              <div>
-                <p class="process-row__title">Согласование</p>
-                <p class="process-row__text">Обсуждение и утверждение концепции.</p>
-              </div>
-            </div>
-            <div class="process-row">
-              <span class="process-row__num">05</span>
-              <div>
-                <p class="process-row__title">Дизайн</p>
-                <p class="process-row__text">Создание всех согласованных элементов.</p>
-              </div>
-            </div>
-            <div class="process-row">
-              <span class="process-row__num">06</span>
-              <div>
-                <p class="process-row__title">Передача</p>
-                <p class="process-row__text">Предоставление готовых материалов.</p>
-              </div>
-            </div>
+          <div class="process-rows" data-appear>
+            <div class="process-row"><span class="process-row__num">01</span><div><p class="process-row__title">Брифинг</p><p class="process-row__text">Знакомство с проектом, задачами и пожеланиями.</p></div></div>
+            <div class="process-row"><span class="process-row__num">02</span><div><p class="process-row__title">Анализ</p><p class="process-row__text">Изучение направления и подбор референсов.</p></div></div>
+            <div class="process-row"><span class="process-row__num">03</span><div><p class="process-row__title">Концепция</p><p class="process-row__text">Разработка визуального направления.</p></div></div>
+            <div class="process-row"><span class="process-row__num">04</span><div><p class="process-row__title">Согласование</p><p class="process-row__text">Обсуждение и утверждение концепции.</p></div></div>
+            <div class="process-row"><span class="process-row__num">05</span><div><p class="process-row__title">Дизайн</p><p class="process-row__text">Создание всех согласованных элементов.</p></div></div>
+            <div class="process-row"><span class="process-row__num">06</span><div><p class="process-row__title">Передача</p><p class="process-row__text">Предоставление готовых материалов.</p></div></div>
           </div>
         </div>
       </section>
 
-      <section class="section">
-        <div class="container">
-          <div class="section-head">
+      <section class="section section--pad-s">
+        <div class="container" data-appear>
+          <div class="section__head">
             <div>
-              <p class="meta-paren">(Стоимость)</p>
-              <h2 class="display h2" style="margin-top: 0.75rem">Стоимость</h2>
+              <p class="eyebrow">(Стоимость)</p>
+              <h2 class="display h2">Стоимость</h2>
             </div>
           </div>
-
           <article class="price-panel">
-            <p class="meta">(Тариф)</p>
-            <h3 class="h3" style="max-width: 16ch; margin-top: 0.75rem">
-              Комплексное оформление Instagram с нуля
-            </h3>
-            <p class="price-panel__amount">15 000 ₽</p>
-            <a class="btn" href="contact.html">Обсудить <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            <p class="eyebrow">(Тариф)</p>
+            <h3 class="h3 price-panel__name">Комплексное оформление Instagram с нуля</h3>
+            <p class="price-panel__amount">15&nbsp;000&nbsp;₽</p>
+            <a class="btn" href="contact.html">Обсудить</a>
             <ul class="price-panel__list">
               <li><span>01</span><span>Анализ и брифинг</span></li>
               <li><span>02</span><span>Разработка визуальной концепции</span></li>
@@ -333,36 +214,25 @@
         </div>
       </section>
 
-      <section class="section">
-        <div class="container">
+      <section class="section section--pad-m">
+        <div class="container" data-appear="slow">
           <div class="extra-banner">
             <div>
-              <p class="meta-paren">(Дополнительно)</p>
-              <h2 class="h3" style="margin-top: 0.75rem; max-width: 18ch">
-                Визуальная система для дальнейшего ведения
-              </h2>
-              <p class="lead" style="margin-top: 1rem">
-                Чтобы ваш Instagram всегда сохранял единый стиль. Если вы планируете вести страницу сами
-                или передать её SMM-специалисту, мы можем дополнительно разработать комплект
-                редактируемых шаблонов.
-              </p>
+              <p class="eyebrow">(Дополнительно)</p>
+              <h2 class="h3">Визуальная система для дальнейшего ведения</h2>
+              <p class="lead">Чтобы ваш Instagram всегда сохранял единый стиль. Если вы планируете вести страницу сами или передать её SMM-специалисту, мы можем дополнительно разработать комплект редактируемых шаблонов.</p>
             </div>
-            <a class="btn" href="services-templates.html">Узнать подробнее <span class="btn__arrow" aria-hidden="true">↗</span></a>
+            <a class="btn" href="services-templates.html">Обсудить комплект</a>
           </div>
         </div>
       </section>
 
-      <section class="section final">
-        <div class="container">
+      <section class="section final section--pad-xl">
+        <div class="container" data-appear>
           <h2 class="display h1 final__title">Начнём?</h2>
-          <p class="final__text">
-            Ваш профиль — первое впечатление о вашем профессионализме. Мы начинаем с изучения вашего
-            проекта, подробно разбираем пожелания и задачи, разрабатываем визуальную концепцию и
-            согласовываем её с вами.
-          </p>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
+          <p class="final__text">Ваш профиль — первое впечатление о вашем профессионализме. Мы начинаем с изучения вашего проекта, подробно разбираем пожелания и задачи, разрабатываем визуальную концепцию и согласовываем её с вами.</p>
+          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
         </div>
-
         <div class="marquee" aria-hidden="true">
           <div class="marquee__track">
             <span>IAM. design bureau · Instagram с нуля · Визуальная концепция · Дизайн профиля ·</span>
@@ -370,57 +240,10 @@
           </div>
         </div>
       </section>
+
     </main>
-
-    <footer class="site-footer">
-      <div class="container">
-        <div class="footer__grid">
-          <div class="footer__brand">
-            <a class="logo" href="index.html" aria-label="IAM. design bureau">
-              <img src="assets/logo.png" alt="IAM. design bureau" width="388" height="152" />
-            </a>
-            <p>Создаём визуал, который работает на образ вашего бренда</p>
-          </div>
-
-          <div>
-            <p class="footer__label">Меню</p>
-            <nav class="footer__links" aria-label="Меню в подвале">
-              <a href="services.html">Услуги</a>
-              <a href="works.html">Работы</a>
-              <a href="process.html">Как мы работаем</a>
-              <a href="pricing.html">Стоимость</a>
-              <a href="about.html">О бюро</a>
-              <a href="faq.html">Вопросы и ответы</a>
-              <a href="contact.html">Контакты и бриф</a>
-            </nav>
-          </div>
-
-          <div>
-            <p class="footer__label">Контакты</p>
-            <div class="footer__contacts">
-              <a href="https://www.instagram.com/iamdsgn_/" target="_blank" rel="noopener noreferrer"
-                >Instagram @iamdsgn_</a
-              >
-              <span>[ЗАМЕНИТЬ] мессенджер</span>
-              <span>[ЗАМЕНИТЬ] e-mail</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="footer__bottom">
-          <p class="footer__copy">
-            © 2026 IAM. design bureau
-            <span aria-hidden="true"> · </span>
-            <a href="contact.html">Политика конфиденциальности [ЗАМЕНИТЬ]</a>
-          </p>
-          <a class="btn" href="contact.html">Заполнить бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </footer>
-
-    <a class="btn float-brief" href="contact.html">Бриф <span class="btn__arrow" aria-hidden="true">↗</span></a>
-
-    <script src="js/main.js" defer></script>
-    <script src="js/home.js" defer></script>
+    <footer data-chrome="footer"></footer>
+    <script src="js/chrome.js" defer></script>
+    <script src="js/polish.js" defer></script>
   </body>
 </html>
