@@ -6,45 +6,300 @@
     <meta name="description" content="О дизайн-бюро IAM." />
     <title>О бюро — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=315" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
-  <body>
+  <body class="about-body">
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active="about"></header>
-    <main id="main">
+    <header data-chrome="header" data-variant="glass" data-active="about"></header>
+    <main id="main" class="about-page">
 
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(О бюро)</p><h1 class="display h1 page-hero__title">О бюро</h1>
-        <p class="page-hero__lead">Создаём визуал, который работает на образ вашего бренда.</p>
-      </div></section>
-      <section class="section section--pad-l"><div class="container" data-appear>
-        <p class="lead about-lead">Наша цель — создать оформление, которое отражает ваш профессиональный уровень. Мы начинаем с изучения проекта, разбираем пожелания и задачи, разрабатываем визуальную концепцию и согласовываем её с вами.</p>
-      </div></section>
-      <section class="section section--cream section--pad-m"><div class="container">
-        <div class="section__head" data-appear>
-          <div><p class="eyebrow">(Команда)</p><h2 class="display h2">Команда</h2></div>
-          <p class="eyebrow">[ЗАМЕНИТЬ] имена, роли, фото</p>
+      <section class="about-hero" aria-label="О бюро">
+        <div class="about-hero__media" aria-hidden="true">
+          <div class="about-hero__drift">
+            <img src="assets/team/hero.jpg?v=2" alt="" width="1600" height="900" decoding="async" fetchpriority="high" />
+          </div>
         </div>
-        <div class="team-grid" data-appear="slow">
-          <article class="team-card"><div class="photo photo--11"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div><h3 class="team-card__name">[ЗАМЕНИТЬ] имя</h3><p class="team-card__role">[ЗАМЕНИТЬ] роль</p></article>
-          <article class="team-card"><div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div><h3 class="team-card__name">[ЗАМЕНИТЬ] имя</h3><p class="team-card__role">[ЗАМЕНИТЬ] роль</p></article>
-          <article class="team-card"><div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div><h3 class="team-card__name">[ЗАМЕНИТЬ] имя</h3><p class="team-card__role">[ЗАМЕНИТЬ] роль</p></article>
-        </div>
-      </div></section>
-      <section class="page-cta section--pad-m">
-        <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Давайте познакомимся через бриф</h2>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
+        <div class="about-hero__veil" aria-hidden="true"></div>
+        <div class="about-hero__fade" aria-hidden="true"></div>
+        <div class="about-hero__content">
+          <img class="about-hero__logo" src="assets/logo.svg?v=11" alt="I AM." width="726" height="285" />
+          <h1 class="about-hero__title"><span class="about-hero__badge">О бюро</span></h1>
         </div>
       </section>
+
+      <section class="about-split">
+        <div class="about-split__inner">
+          <div class="about-split__left" data-appear>
+            <h2 class="about-split__heading">Создаём визуал,<br />который работает</h2>
+          </div>
+          <div class="about-split__right" data-appear>
+            <ol class="about-list">
+              <li class="about-list__item is-open">
+                <p class="about-list__num">01</p>
+                <div>
+                  <h3 class="about-list__title">Брендинг</h3>
+                  <p class="about-list__text">Стратегия, логотип и визуальная система, которая держит образ бренда на всех носителях.</p>
+                </div>
+              </li>
+              <li class="about-list__item">
+                <p class="about-list__num">02</p>
+                <div>
+                  <h3 class="about-list__title">Арт-дирекшн</h3>
+                  <p class="about-list__text">Единое визуальное направление проекта — от концепции до финальных материалов.</p>
+                </div>
+              </li>
+              <li class="about-list__item">
+                <p class="about-list__num">03</p>
+                <div>
+                  <h3 class="about-list__title">Social Media</h3>
+                  <p class="about-list__text">Оформление профилей, контент и шаблоны, которые собирают ленту в цельный образ.</p>
+                </div>
+              </li>
+              <li class="about-list__item">
+                <p class="about-list__num">04</p>
+                <div>
+                  <h3 class="about-list__title">Digital</h3>
+                  <p class="about-list__text">Сайты, лендинги и digital-носители в том же визуальном языке, что и бренд.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-acc" aria-label="Команда" data-team-acc>
+        <div class="team-acc__head" data-appear>
+          <h2 class="team-acc__title">Команда бюро</h2>
+        </div>
+        <div class="team-acc__strip" data-appear="slow" role="list">
+          <div
+            class="team-acc__panel is-open"
+            role="listitem"
+          >
+            <div
+              class="team-acc__hit"
+              role="button"
+              tabindex="0"
+              aria-expanded="true"
+              aria-label="[ЗАМЕНИТЬ] имя"
+              data-team-panel
+            >
+              <span class="team-acc__media" aria-hidden="true">
+                <span class="team-acc__layer team-acc__layer--bw">
+                  <span class="team-acc__ph team-acc__ph--bw">01</span>
+                </span>
+                <span class="team-acc__layer team-acc__layer--color">
+                  <span class="team-acc__ph team-acc__ph--color">[ЗАМЕНИТЬ ФОТО]</span>
+                </span>
+              </span>
+              <span class="team-acc__rail">
+                <span class="team-acc__rail-num">01</span>
+                <span class="team-acc__rail-name">[ЗАМЕНИТЬ] имя</span>
+              </span>
+              <div class="team-acc__meta">
+                <p class="team-acc__role">[ЗАМЕНИТЬ] роль</p>
+                <p class="team-acc__name">[ЗАМЕНИТЬ] имя</p>
+                <div class="team-acc__socials">
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-acc__panel" role="listitem">
+            <div
+              class="team-acc__hit"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-label="[ЗАМЕНИТЬ] имя"
+              data-team-panel
+            >
+              <span class="team-acc__media" aria-hidden="true">
+                <span class="team-acc__layer team-acc__layer--bw">
+                  <span class="team-acc__ph team-acc__ph--bw">02</span>
+                </span>
+                <span class="team-acc__layer team-acc__layer--color">
+                  <span class="team-acc__ph team-acc__ph--color">[ЗАМЕНИТЬ ФОТО]</span>
+                </span>
+              </span>
+              <span class="team-acc__rail">
+                <span class="team-acc__rail-num">02</span>
+                <span class="team-acc__rail-name">[ЗАМЕНИТЬ] имя</span>
+              </span>
+              <div class="team-acc__meta">
+                <p class="team-acc__role">[ЗАМЕНИТЬ] роль</p>
+                <p class="team-acc__name">[ЗАМЕНИТЬ] имя</p>
+                <div class="team-acc__socials">
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-acc__panel" role="listitem">
+            <div
+              class="team-acc__hit"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-label="[ЗАМЕНИТЬ] имя"
+              data-team-panel
+            >
+              <span class="team-acc__media" aria-hidden="true">
+                <span class="team-acc__layer team-acc__layer--bw">
+                  <span class="team-acc__ph team-acc__ph--bw">03</span>
+                </span>
+                <span class="team-acc__layer team-acc__layer--color">
+                  <span class="team-acc__ph team-acc__ph--color">[ЗАМЕНИТЬ ФОТО]</span>
+                </span>
+              </span>
+              <span class="team-acc__rail">
+                <span class="team-acc__rail-num">03</span>
+                <span class="team-acc__rail-name">[ЗАМЕНИТЬ] имя</span>
+              </span>
+              <div class="team-acc__meta">
+                <p class="team-acc__role">[ЗАМЕНИТЬ] роль</p>
+                <p class="team-acc__name">[ЗАМЕНИТЬ] имя</p>
+                <div class="team-acc__socials">
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-acc__panel" role="listitem">
+            <div
+              class="team-acc__hit"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-label="[ЗАМЕНИТЬ] имя"
+              data-team-panel
+            >
+              <span class="team-acc__media" aria-hidden="true">
+                <span class="team-acc__layer team-acc__layer--bw">
+                  <span class="team-acc__ph team-acc__ph--bw">04</span>
+                </span>
+                <span class="team-acc__layer team-acc__layer--color">
+                  <span class="team-acc__ph team-acc__ph--color">[ЗАМЕНИТЬ ФОТО]</span>
+                </span>
+              </span>
+              <span class="team-acc__rail">
+                <span class="team-acc__rail-num">04</span>
+                <span class="team-acc__rail-name">[ЗАМЕНИТЬ] имя</span>
+              </span>
+              <div class="team-acc__meta">
+                <p class="team-acc__role">[ЗАМЕНИТЬ] роль</p>
+                <p class="team-acc__name">[ЗАМЕНИТЬ] имя</p>
+                <div class="team-acc__socials">
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="team-acc__panel" role="listitem">
+            <div
+              class="team-acc__hit"
+              role="button"
+              tabindex="0"
+              aria-expanded="false"
+              aria-label="[ЗАМЕНИТЬ] имя"
+              data-team-panel
+            >
+              <span class="team-acc__media" aria-hidden="true">
+                <span class="team-acc__layer team-acc__layer--bw">
+                  <span class="team-acc__ph team-acc__ph--bw">05</span>
+                </span>
+                <span class="team-acc__layer team-acc__layer--color">
+                  <span class="team-acc__ph team-acc__ph--color">[ЗАМЕНИТЬ ФОТО]</span>
+                </span>
+              </span>
+              <span class="team-acc__rail">
+                <span class="team-acc__rail-num">05</span>
+                <span class="team-acc__rail-name">[ЗАМЕНИТЬ] имя</span>
+              </span>
+              <div class="team-acc__meta">
+                <p class="team-acc__role">[ЗАМЕНИТЬ] роль</p>
+                <p class="team-acc__name">[ЗАМЕНИТЬ] имя</p>
+                <div class="team-acc__socials">
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                  <a class="team-acc__social" href="#" data-team-social tabindex="-1">[ЗАМЕНИТЬ]</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-mark" aria-label="IAM.">
+        <div class="about-mark__inner" data-appear>
+          <img class="about-mark__logo" src="assets/logo.svg?v=11" alt="I AM." width="726" height="285" />
+          <p class="about-mark__text">IAM. design bureau — визуал, который работает на образ вашего бренда.</p>
+        </div>
+      </section>
+
+      <section class="about-grid">
+        <div class="about-grid__inner">
+          <div class="about-grid__left" data-appear>
+            <h2 class="about-split__heading">Как мы смотрим<br />на работу</h2>
+          </div>
+          <div class="about-grid__right" data-appear>
+            <article class="about-grid__item">
+              <h3 class="about-grid__title">Смысл</h3>
+              <p class="about-grid__text">Сначала задача и аудитория — потом форма. Без декора ради декора.</p>
+            </article>
+            <article class="about-grid__item">
+              <h3 class="about-grid__title">Система</h3>
+              <p class="about-grid__text">Делаем так, чтобы стиль держался дальше ленты, упаковки и следующих запусков.</p>
+            </article>
+            <article class="about-grid__item">
+              <h3 class="about-grid__title">Процесс</h3>
+              <p class="about-grid__text">Бриф, концепция, правки и финал — прозрачно и по шагам.</p>
+            </article>
+            <article class="about-grid__item">
+              <h3 class="about-grid__title">Результат</h3>
+              <p class="about-grid__text">Готовые материалы и понятные правила, как ими пользоваться.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-end">
+        <div class="about-end__inner" data-appear>
+          <a class="about-end__btn" href="contact.html">Обсудить проект</a>
+          <a class="about-end__link" href="works.html">Смотреть работы</a>
+        </div>
+      </section>
+
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
-    <script src="js/polish.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
+    <script src="js/polish.js?v=107" defer></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/about-team.js?v=3" defer></script>
   </body>
 </html>

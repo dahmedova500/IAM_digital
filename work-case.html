@@ -6,11 +6,16 @@
     <meta name="description" content="Кейс IAM. design bureau." />
     <title>Кейс — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -19,17 +24,17 @@
     <main id="main">
 
       <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Кейс)</p><h1 class="display h1 page-hero__title">[ЗАМЕНИТЬ] название</h1>
-        <p class="page-hero__lead">[ЗАМЕНИТЬ] ниша · что делали · срок</p>
+<h1 class="display h1 page-hero__title" data-motion="heading">Veranda</h1>
+        <p class="page-hero__lead" data-motion="text">Красота · логотип и айдентика</p>
       </div></section>
       <section class="section section--pad-m"><div class="container split-page" data-appear>
         <div>
-          <div class="content-block"><h2 class="content-block__title">Задача</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
-          <div class="content-block"><h2 class="content-block__title">Решение</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
-          <div class="content-block"><h2 class="content-block__title">Результат</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
-          <div class="content-block"><h2 class="content-block__title">Отзыв</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
+          <div class="content-block"><h2 class="content-block__title">Задача</h2><p class="lead" data-motion="text">Собрать узнаваемый логотип для beauty-бренда: мягкий характер, премиум и природный образ без лишнего декора.</p></div>
+          <div class="content-block"><h2 class="content-block__title">Решение</h2><p class="lead" data-motion="text">Каллиграфический акцент на «V», высокий контраст серифа и спокойный пыльно-розовый тон на тёмно-зелёном фоне.</p></div>
+          <div class="content-block"><h2 class="content-block__title">Результат</h2><p class="lead" data-motion="text">Логотип читается как обложка бренда — цельный, дорогой, готовый к упаковке и digital.</p></div>
+          <div class="content-block"><h2 class="content-block__title">Отзыв</h2><p class="lead" data-motion="text">Образ сразу «сел» на продукт: мягко, но с характером.</p></div>
         </div>
-        <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
+        <div class="photo photo--wide" data-motion="image"><img src="assets/works/veranda.jpg" alt="Veranda" width="1024" height="502" loading="lazy" decoding="async" /></div>
       </div></section>
       <section class="section section--pad-s"><div class="container actions">
         <a class="btn" href="works.html">Все работы</a>
@@ -38,7 +43,11 @@
 
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
     <script src="js/polish.js" defer></script>
+    <script src="js/motion.js" defer></script>
   </body>
 </html>

@@ -6,45 +6,154 @@
     <meta name="description" content="Этапы работы IAM. design bureau." />
     <title>Как мы работаем — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active="process"></header>
-    <main id="main">
+    <header data-chrome="header" data-variant="glass" data-active="process"></header>
+    <main id="main" class="process-page">
 
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Процесс)</p><h1 class="display h1 page-hero__title">Как мы работаем</h1>
-        <p class="page-hero__lead">От идеи до готового профиля — шесть этапов.</p>
-      </div></section>
-      <section class="section section--pad-l"><div class="container" data-appear>
-        <div class="process-rows">
-          <div class="process-row"><span class="process-row__num">01</span><div><p class="process-row__title">Брифинг</p><p class="process-row__text">Знакомство с проектом, задачами и пожеланиями.</p></div></div>
-          <div class="process-row"><span class="process-row__num">02</span><div><p class="process-row__title">Анализ</p><p class="process-row__text">Изучение направления и подбор референсов.</p></div></div>
-          <div class="process-row"><span class="process-row__num">03</span><div><p class="process-row__title">Концепция</p><p class="process-row__text">Разработка визуального направления.</p></div></div>
-          <div class="process-row"><span class="process-row__num">04</span><div><p class="process-row__title">Согласование</p><p class="process-row__text">Обсуждение и утверждение концепции.</p></div></div>
-          <div class="process-row"><span class="process-row__num">05</span><div><p class="process-row__title">Дизайн</p><p class="process-row__text">Создание всех согласованных элементов.</p></div></div>
-          <div class="process-row"><span class="process-row__num">06</span><div><p class="process-row__title">Передача</p><p class="process-row__text">Предоставление готовых материалов.</p></div></div>
-        </div>
-      </div></section>
-      <section class="section section--cream section--pad-m"><div class="container split-page" data-appear>
-        <div><h2 class="content-block__title">Что понадобится от вас</h2><p class="lead">[ЗАМЕНИТЬ]</p></div>
-        <div><h2 class="content-block__title">Правила работы</h2><p class="lead">[ЗАМЕНИТЬ] коммуникация, правки, оплата, сроки, передача файлов</p></div>
-      </div></section>
-      <section class="page-cta section--pad-m">
-        <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Готовы начать работу</h2>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
+      <section class="process-faq" aria-label="Как мы работаем">
+        <div class="process-faq__layout">
+          <div class="process-faq__left" data-appear>
+            <p class="process-faq__label"><span>Как мы работаем</span></p>
+            <div class="process-faq__cluster">
+              <h1 class="process-faq__title">От идеи до готового профиля</h1>
+
+              <div class="process-path" data-process-path aria-hidden="true">
+                <div class="process-path__node process-path__node--a">
+                  <span class="process-path__glow"></span>
+                  <span class="process-path__star"></span>
+                  <span class="process-path__letter">A</span>
+                </div>
+                <div class="process-path__rail">
+                  <span class="process-path__line"></span>
+                </div>
+                <div class="process-path__node process-path__node--b">
+                  <span class="process-path__glow"></span>
+                  <span class="process-path__star"></span>
+                  <span class="process-path__letter">B</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-faq__right" data-process-accordion>
+            <div class="process-acc is-open" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="true">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">01</span>
+                  Брифинг — разбираемся, что вам нужно
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel">
+                <p class="process-acc__text">
+                  Мы отправляем подробный бриф с вопросами о ваших услугах, клиентах и пожеланиях, а затем обсуждаем ответы лично. Всё сказанное фиксируем, и дальше работа опирается на этот документ.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">02</span>
+                  Анализ — изучаем нишу и аудиторию
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Изучаем ваше направление и аудиторию, формулируем визуальное позиционирование и подбираем референсы. Вы смотрите подборку и говорите, что откликается, а что нет.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">03</span>
+                  Концепция — собираем визуальное направление
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Разрабатываем визуальное направление: палитру, шрифты и графические элементы. Показываем их на примерах аватарки, обложек и ленты, чтобы вы увидели профиль целиком.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">04</span>
+                  Согласование — утверждаем вместе с вами
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Обсуждаем концепцию, вносим правки и утверждаем её вместе с вами. Это происходит до основной работы, поэтому дальше ничего не приходится переделывать.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">05</span>
+                  Дизайн — создаём все элементы
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Создаём аватарку, шапку, до шести обложек актуальных, первые девять публикаций, обложки Reels и три шаблона Stories. Всё строго по утверждённой концепции.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">06</span>
+                  Передача — передаём и объясняем
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Передаём все материалы и объясняем, как их загрузить и использовать. Профиль можно вести самостоятельно или передать специалисту, а для единого стиля в будущем можно отдельно заказать комплект шаблонов.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-faq__cta">
+              <a class="process-faq__cta-btn" href="contact.html">Готовы начать работу?</a>
+            </div>
+          </div>
         </div>
       </section>
+
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
-    <script src="js/polish.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
+    <script src="js/polish.js?v=106" defer></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/process-accordion.js?v=2" defer></script>
   </body>
 </html>

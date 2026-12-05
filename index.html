@@ -6,47 +6,50 @@
     <meta name="description" content="IAM. design bureau — визуальное оформление Instagram с нуля для экспертов." />
     <title>IAM. design bureau — Instagram, который отражает ваш уровень</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=321" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
-  <body>
+  <body class="page-home">
+    <div class="ambient-glow" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active=""></header>
+    <header data-chrome="header" data-variant="glass" data-active=""></header>
     <main id="main">
 
-      <section class="hero">
-        <div class="container hero__grid">
-          <div class="hero__copy" data-appear="fast">
-            <div class="hero__corners">
-              <span class="eyebrow">(Дизайн-бюро)</span>
-              <span class="eyebrow">Instagram с нуля</span>
-              <span class="status"><span class="status__dot" aria-hidden="true"></span> Принимаем проекты</span>
-            </div>
-            <h1 class="display h1 text-dual hero__title">
-              <span class="is-dim">Instagram,</span> который отражает ваш профессиональный уровень
-            </h1>
-            <p class="hero__lead">Разрабатываем визуальное оформление профиля с нуля</p>
-            <div class="actions">
-              <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
-              <a class="btn" href="works.html">Смотреть работы</a>
-            </div>
+      <section class="hero hero--stage" data-motion="hero">
+        <div class="hero-stage__media" aria-hidden="true">
+          <div class="hero-stage__drift">
+            <img class="hero-stage__img" src="assets/hero-arch.jpg" alt="" width="1024" height="576" decoding="async" fetchpriority="high" />
           </div>
-          <div class="hero__visual" data-appear="slow">
-            <span class="ghost-num hero__ghost" aria-hidden="true">01</span>
-            <div class="photo photo--45">
-              <span class="photo__ph">[ЗАМЕНИТЬ ФОТО]<br />mockup профиля</span>
-            </div>
+          <div class="hero-stage__shade"></div>
+          <div class="hero-stage__glow"></div>
+          <div class="hero-stage__veil" data-hero-veil></div>
+          <div class="hero-stage__fade"></div>
+        </div>
+        <div class="hero-stage__content">
+          <h1 class="hero-stage__brand">
+            <img class="hero-stage__mark" src="assets/logo.svg?v=11" alt="I AM." width="726" height="285" decoding="async" />
+          </h1>
+          <p class="hero-stage__lead">I AM — бюро брендинга и&nbsp;визуальных коммуникаций. Помогаем бизнесу выделяться на&nbsp;рынке, формировать узнаваемость и&nbsp;превращать свою ценность в&nbsp;сильный образ бренда.</p>
+          <div class="hero-stage__actions actions">
+            <a class="btn btn--light" data-motion="button" href="https://www.instagram.com/iamdsgn_/" target="_blank" rel="noopener noreferrer">Смотреть профиль</a>
+            <a class="btn btn--ghost-light" data-motion="button" href="contact.html">Заполнить бриф</a>
           </div>
         </div>
       </section>
 
-      <section class="section section--pad-l">
-        <div class="container manifesto-wrap" data-appear>
-          <p class="manifesto" data-manifesto>
+      <section class="manifesto-band" aria-label="Манифест">
+        <div class="manifesto-band__inner">
+          <p class="manifesto-band__text" data-manifesto>
             <span class="word">Не</span>
             <span class="word">просто</span>
             <span class="word">красивая</span>
@@ -57,181 +60,438 @@
             <span class="word">коммуникация</span>
             <span class="word">специалиста.</span>
           </p>
-          <p class="manifesto-note">Instagram для экспертов: от концепции до готового профиля.</p>
         </div>
       </section>
 
-      <section class="section section--cream section--pad-m">
-        <div class="container">
-          <div class="section__head" data-appear>
-            <div>
-              <p class="eyebrow">(Задача)</p>
-              <h2 class="display h2">Что даёт оформление</h2>
-            </div>
-          </div>
-          <div class="task-grid" data-appear="slow">
-            <article class="task-item"><p class="task-item__num">01</p><p class="task-item__text">Формирует профессиональное впечатление о специалисте</p></article>
-            <article class="task-item"><p class="task-item__num">02</p><p class="task-item__text">Выстраивает доверие потенциальных клиентов</p></article>
-            <article class="task-item"><p class="task-item__num">03</p><p class="task-item__text">Эстетично презентует услуги и процедуры</p></article>
-            <article class="task-item"><p class="task-item__num">04</p><p class="task-item__text">Создаёт узнаваемый и целостный образ страницы</p></article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section--offwhite section--pad-xl">
-        <div class="container">
-          <div class="section__head" data-appear>
-            <div>
-              <p class="section-num">01 / 04</p>
-              <h2 class="display h2">Что входит в работу</h2>
-            </div>
-          </div>
-          <div class="split" data-appear>
-            <div class="split__media">
-              <span class="ghost-num split__ghost ghost-num--fill" aria-hidden="true">01</span>
-              <div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-            </div>
-            <div class="split__copy">
-              <p class="eyebrow">(Анализ)</p>
-              <h3 class="h3">Анализ и подготовка</h3>
-              <p class="lead">Подробный бриф. Изучение направления и целевой аудитории. Определение визуального позиционирования. Подбор референсов.</p>
-              <a class="btn" href="services-instagram.html">Что входит в оформление</a>
-            </div>
-          </div>
-          <div class="split split--flip" data-appear="slow">
-            <div class="split__media">
-              <span class="ghost-num split__ghost" aria-hidden="true">02</span>
-              <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-            </div>
-            <div class="split__copy">
-              <p class="eyebrow">(Профиль)</p>
-              <h3 class="h3">Оформление профиля</h3>
-              <p class="lead">Разработка аватарки. Оформление шапки профиля. До 6 обложек актуальных Stories.</p>
-              <a class="btn" href="services-instagram.html">Смотреть состав</a>
-            </div>
-          </div>
-          <div class="split" data-appear>
-            <div class="split__media">
-              <span class="ghost-num split__ghost ghost-num--fill" aria-hidden="true">03</span>
-              <div class="photo photo--11"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-            </div>
-            <div class="split__copy">
-              <p class="eyebrow">(Концепция)</p>
-              <h3 class="h3">Визуальная концепция</h3>
-              <p class="lead">Цветовая палитра. Типографика. Графические элементы. Единая стилистика профиля.</p>
-              <a class="btn" href="services-instagram.html">Перейти к услуге</a>
-            </div>
-          </div>
-          <div class="split split--flip" data-appear="fast">
-            <div class="split__media">
-              <span class="ghost-num split__ghost" aria-hidden="true">04</span>
-              <div class="photo photo--wide"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-            </div>
-            <div class="split__copy">
-              <p class="eyebrow">(Контент)</p>
-              <h3 class="h3">Дизайн контента</h3>
-              <p class="lead">Визуал первых 9 публикаций. Обложки Reels. 3 шаблона Stories.</p>
-              <a class="btn" href="services-instagram.html">Смотреть состав</a>
-            </div>
+      <section class="outcome-stage" aria-label="Что даёт оформление">
+        <div class="container outcome-stage__inner">
+          <h2 class="outcome-stage__title">Что даёт оформление</h2>
+          <div class="outcome-bento">
+            <article class="outcome-card">
+              <span class="outcome-card__idx" aria-hidden="true">01</span>
+              <div class="outcome-card__body">
+                <h3 class="outcome-card__label">Впечатление</h3>
+                <p class="outcome-card__text">Формирует профессиональное впечатление о&nbsp;бренде</p>
+              </div>
+            </article>
+            <article class="outcome-card">
+              <span class="outcome-card__idx" aria-hidden="true">02</span>
+              <div class="outcome-card__body">
+                <h3 class="outcome-card__label">Подача</h3>
+                <p class="outcome-card__text">Эстетично презентует услуги и процедуры</p>
+              </div>
+            </article>
+            <article class="outcome-card">
+              <span class="outcome-card__idx" aria-hidden="true">03</span>
+              <div class="outcome-card__body">
+                <h3 class="outcome-card__label">Образ</h3>
+                <p class="outcome-card__text">Создаёт узнаваемый и целостный образ страницы</p>
+              </div>
+            </article>
+            <article class="outcome-card">
+              <span class="outcome-card__idx" aria-hidden="true">04</span>
+              <div class="outcome-card__body">
+                <h3 class="outcome-card__label">Доверие</h3>
+                <p class="outcome-card__text">Укрепляет доверие к&nbsp;бренду и&nbsp;экспертизе</p>
+              </div>
+            </article>
+            <article class="outcome-card">
+              <span class="outcome-card__idx" aria-hidden="true">05</span>
+              <div class="outcome-card__body">
+                <h3 class="outcome-card__label">Система</h3>
+                <p class="outcome-card__text">Выстраивает единую визуальную систему контента</p>
+              </div>
+            </article>
+            <article class="outcome-card">
+              <span class="outcome-card__idx" aria-hidden="true">06</span>
+              <div class="outcome-card__body">
+                <h3 class="outcome-card__label">Отклик</h3>
+                <p class="outcome-card__text">Усиливает интерес и стимулирует обращения</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
 
-      <section class="section section--pad-m">
-        <div class="container">
-          <div class="section__head" data-appear>
-            <div>
-              <p class="eyebrow">(Работы)</p>
-              <h2 class="display h2">Визуальный подход в проектах</h2>
+      <section class="works-stack" id="works-stack" aria-label="От идеи до результата">
+        <div class="container works-stack__inner">
+          <header class="works-stack__head">
+            <h2 class="works-stack__title">От идеи до результата</h2>
+            <a class="works-stack__all" href="works.html">Смотреть все</a>
+          </header>
+
+          <div class="works-stack__list" data-works-stack>
+            <div class="stack-slot" style="--i: 0">
+              <a
+                class="stack-card"
+                href="work-case.html"
+                aria-label="Veranda"
+                style="--cover: 0"
+              >
+                <div class="stack-card__media">
+                  <img
+                    src="assets/works/veranda-stack.webp"
+                    alt=""
+                    width="1024"
+                    height="502"
+                    decoding="async"
+                    fetchpriority="high"
+                  />
+                </div>
+                <span class="stack-card__niche">Красота</span>
+                <span class="stack-card__go" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </span>
+                <div class="stack-card__copy">
+                  <h3 class="stack-card__name">Veranda</h3>
+                  <p class="stack-card__meta">Красота · логотип</p>
+                </div>
+              </a>
             </div>
-            <p class="lead">Примеры визуального стиля</p>
-          </div>
-          <div class="works-row" data-appear="slow">
-            <a class="work-card" href="work-case.html">
-              <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-              <h3 class="work-card__title">[ЗАМЕНИТЬ] название проекта</h3>
-              <p class="work-card__meta">[ЗАМЕНИТЬ] ниша</p>
-            </a>
-            <a class="work-card" href="work-case.html">
-              <div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-              <h3 class="work-card__title">[ЗАМЕНИТЬ] короткое имя</h3>
-              <p class="work-card__meta">[ЗАМЕНИТЬ] ниша · тип работы</p>
-            </a>
-            <a class="work-card" href="work-case.html">
-              <div class="photo photo--11"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
-              <h3 class="work-card__title">[ЗАМЕНИТЬ] ещё один кейс</h3>
-              <p class="work-card__meta">[ЗАМЕНИТЬ]</p>
-            </a>
-          </div>
-          <div class="section-actions" data-appear>
-            <a class="btn" href="works.html">Все работы</a>
+
+            <div class="stack-slot" style="--i: 1">
+              <a
+                class="stack-card"
+                href="work-case.html"
+                aria-label="Maera Jewelry"
+                style="--cover: 0"
+              >
+                <div class="stack-card__media">
+                  <img
+                    src="assets/works/maera-stack.webp"
+                    alt=""
+                    width="1024"
+                    height="516"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="stack-card__niche">Ювелирный бренд</span>
+                <span class="stack-card__go" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </span>
+                <div class="stack-card__copy">
+                  <h3 class="stack-card__name">Maera Jewelry</h3>
+                  <p class="stack-card__meta">Красота · ювелирный бренд</p>
+                </div>
+              </a>
+            </div>
+
+            <div class="stack-slot" style="--i: 2">
+              <a
+                class="stack-card"
+                href="work-case.html"
+                aria-label="RAW studio"
+                style="--cover: 0"
+              >
+                <div class="stack-card__media">
+                  <img
+                    src="assets/works/raw-studio-stack.webp"
+                    alt=""
+                    width="1024"
+                    height="498"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="stack-card__niche">Fashion</span>
+                <span class="stack-card__go" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </span>
+                <div class="stack-card__copy">
+                  <h3 class="stack-card__name">RAW studio</h3>
+                  <p class="stack-card__meta">Fashion · логотип</p>
+                </div>
+              </a>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section section--cream section--pad-l">
-        <div class="container">
-          <div class="section__head" data-appear>
-            <div>
-              <p class="eyebrow">(Процесс)</p>
-              <h2 class="display h2">От идеи до готового профиля</h2>
-            </div>
+      <section class="include-stage" aria-label="Наши услуги">
+        <div class="include-stage__content">
+          <div class="include-stage__inner">
+            <h2 class="include-stage__title">Наши услуги</h2>
           </div>
-          <div class="process-rows" data-appear>
-            <div class="process-row"><span class="process-row__num">01</span><div><p class="process-row__title">Брифинг</p><p class="process-row__text">Знакомство с проектом, задачами и пожеланиями.</p></div></div>
-            <div class="process-row"><span class="process-row__num">02</span><div><p class="process-row__title">Анализ</p><p class="process-row__text">Изучение направления и подбор референсов.</p></div></div>
-            <div class="process-row"><span class="process-row__num">03</span><div><p class="process-row__title">Концепция</p><p class="process-row__text">Разработка визуального направления.</p></div></div>
-            <div class="process-row"><span class="process-row__num">04</span><div><p class="process-row__title">Согласование</p><p class="process-row__text">Обсуждение и утверждение концепции.</p></div></div>
-            <div class="process-row"><span class="process-row__num">05</span><div><p class="process-row__title">Дизайн</p><p class="process-row__text">Создание всех согласованных элементов.</p></div></div>
-            <div class="process-row"><span class="process-row__num">06</span><div><p class="process-row__title">Передача</p><p class="process-row__text">Предоставление готовых материалов.</p></div></div>
+
+          <div class="include-rail" data-include-rail>
+            <div class="include-rail__track">
+              <article class="include-card">
+                <div class="include-card__media">
+                  <img
+                    src="assets/include/soxity.png"
+                    alt=""
+                    width="684"
+                    height="383"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <a class="include-card__cta" href="services.html#branding">Смотреть услуги</a>
+                </div>
+                <h3 class="include-card__label">Branding &amp; Identity</h3>
+                <p class="include-card__text">
+                  От идеи и позиционирования до целостной визуальной системы,
+                  которая выделяет бренд среди конкурентов.
+                </p>
+              </article>
+
+              <article class="include-card">
+                <div class="include-card__media">
+                  <img
+                    src="assets/include/spazio.png"
+                    alt=""
+                    width="710"
+                    height="1262"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <a class="include-card__cta" href="services.html#art-direction">Смотреть услуги</a>
+                </div>
+                <h3 class="include-card__label">Art Direction</h3>
+                <p class="include-card__text">
+                  От идеи и концепции до целостного визуального результата.
+                  Управляем тем, как выглядит и воспринимается проект.
+                </p>
+              </article>
+
+              <article class="include-card">
+                <div class="include-card__media">
+                  <img
+                    src="assets/include/nuance.png"
+                    alt=""
+                    width="749"
+                    height="397"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <a class="include-card__cta" href="services.html#graphic">Смотреть услуги</a>
+                </div>
+                <h3 class="include-card__label">Graphic Design</h3>
+                <p class="include-card__text">
+                  Создаём визуальные материалы, которые усиливают характер бренда
+                  и формируют целостную коммуникацию.
+                </p>
+              </article>
+
+              <article class="include-card">
+                <div class="include-card__media">
+                  <img
+                    src="assets/include/agency.png"
+                    alt=""
+                    width="653"
+                    height="911"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <a class="include-card__cta" href="services.html#motion">Смотреть услуги</a>
+                </div>
+                <h3 class="include-card__label">Motion Design</h3>
+                <p class="include-card__text">
+                  Оживляем визуальные идеи с помощью движения, создавая
+                  выразительную и динамичную коммуникацию бренда.
+                </p>
+              </article>
+
+              <article class="include-card">
+                <div class="include-card__media">
+                  <img
+                    src="assets/include/soxity.png"
+                    alt=""
+                    width="684"
+                    height="383"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <a class="include-card__cta" href="services.html#social">Смотреть услуги</a>
+                </div>
+                <h3 class="include-card__label">Social Media Design</h3>
+                <p class="include-card__text">
+                  Визуальная коммуникация бренда в социальных сетях, которая
+                  формирует узнаваемость и усиливает его характер.
+                </p>
+              </article>
+
+              <article class="include-card">
+                <div class="include-card__media">
+                  <img
+                    src="assets/include/nuance.png"
+                    alt=""
+                    width="749"
+                    height="397"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <a class="include-card__cta" href="services.html#web">Смотреть услуги</a>
+                </div>
+                <h3 class="include-card__label">Web Design</h3>
+                <p class="include-card__text">
+                  Проектируем цифровые пространства, в которых эстетика
+                  сочетается с удобством и функциональностью.
+                </p>
+              </article>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="section section--pad-s">
-        <div class="container" data-appear>
-          <div class="section__head">
-            <div>
-              <p class="eyebrow">(Стоимость)</p>
-              <h2 class="display h2">Стоимость</h2>
+      <section class="process-stage" id="process-stage" aria-label="Как мы работаем">
+        <div class="process-stage__scene">
+          <div class="process-stage__layout">
+            <div class="process-stage__left">
+              <p class="process-stage__label">Процесс</p>
+              <h2 class="process-stage__title">От идеи до готового профиля</h2>
+
+              <div class="process-stage__digit" aria-hidden="true">
+                <div class="process-stage__digit-mask">
+                  <div class="process-stage__digit-reel">
+                    <span>01</span>
+                    <span>02</span>
+                    <span>03</span>
+                    <span>04</span>
+                    <span>05</span>
+                    <span>06</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="process-stage__progress" aria-hidden="true">
+                <div class="process-stage__bar">
+                  <span class="process-stage__bar-fill"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="process-stage__right">
+              <div class="process-stage__cards" data-process-cards>
+                <article class="process-card" data-step="0" tabindex="0">
+                  <h3 class="process-card__name">Брифинг</h3>
+                  <p class="process-card__lead">Разбираемся, что вам нужно</p>
+                  <p class="process-card__text">
+                    Мы отправляем подробный бриф с вопросами о ваших услугах, клиентах и пожеланиях, а затем обсуждаем ответы лично. Всё сказанное фиксируем, и дальше работа опирается на этот документ.
+                  </p>
+                </article>
+
+                <article class="process-card" data-step="1" tabindex="0">
+                  <h3 class="process-card__name">Анализ</h3>
+                  <p class="process-card__lead">Изучаем нишу и аудиторию</p>
+                  <p class="process-card__text">
+                    Изучаем ваше направление и аудиторию, формулируем визуальное позиционирование и подбираем референсы. Вы смотрите подборку и говорите, что откликается, а что нет.
+                  </p>
+                </article>
+
+                <article class="process-card" data-step="2" tabindex="0">
+                  <h3 class="process-card__name">Концепция</h3>
+                  <p class="process-card__lead">Собираем визуальное направление</p>
+                  <p class="process-card__text">
+                    Разрабатываем визуальное направление: палитру, шрифты и графические элементы. Показываем их на примерах аватарки, обложек и ленты, чтобы вы увидели профиль целиком.
+                  </p>
+                </article>
+
+                <article class="process-card" data-step="3" tabindex="0">
+                  <h3 class="process-card__name">Согласование</h3>
+                  <p class="process-card__lead">Утверждаем вместе с вами</p>
+                  <p class="process-card__text">
+                    Обсуждаем концепцию, вносим правки и утверждаем её вместе с вами. Это происходит до основной работы, поэтому дальше ничего не приходится переделывать.
+                  </p>
+                </article>
+
+                <article class="process-card" data-step="4" tabindex="0">
+                  <h3 class="process-card__name">Дизайн</h3>
+                  <p class="process-card__lead">Создаём все элементы</p>
+                  <p class="process-card__text">
+                    Создаём аватарку, шапку, до шести обложек актуальных, первые девять публикаций, обложки Reels и три шаблона Stories. Всё строго по утверждённой концепции.
+                  </p>
+                </article>
+
+                <article class="process-card" data-step="5" tabindex="0">
+                  <h3 class="process-card__name">Передача</h3>
+                  <p class="process-card__lead">Передаём и объясняем</p>
+                  <p class="process-card__text">
+                    Передаём все материалы и объясняем, как их загрузить и использовать. Профиль можно вести самостоятельно или передать специалисту, а для единого стиля в будущем можно отдельно заказать комплект шаблонов.
+                  </p>
+                </article>
+              </div>
             </div>
           </div>
-          <article class="price-panel">
-            <p class="eyebrow">(Тариф)</p>
-            <h3 class="h3 price-panel__name">Комплексное оформление Instagram с нуля</h3>
-            <p class="price-panel__amount">15&nbsp;000&nbsp;₽</p>
-            <a class="btn" href="contact.html">Обсудить</a>
-            <ul class="price-panel__list">
-              <li><span>01</span><span>Анализ и брифинг</span></li>
-              <li><span>02</span><span>Разработка визуальной концепции</span></li>
-              <li><span>03</span><span>Оформление профиля</span></li>
-              <li><span>04</span><span>До 6 обложек Highlights</span></li>
-              <li><span>05</span><span>Визуал первых 9 публикаций</span></li>
-              <li><span>06</span><span>Обложки Reels</span></li>
-              <li><span>07</span><span>3 шаблона Stories</span></li>
+        </div>
+      </section>
+
+      <section class="pricing-stage" id="pricing" aria-label="Стоимость">
+        <div class="pricing-stage__layout">
+          <div class="pricing-stage__offer">
+            <p class="pricing-stage__label">Стоимость</p>
+            <h2 class="pricing-stage__title">Комплексное оформление профиля с нуля</h2>
+            <p class="pricing-stage__amount">15&nbsp;000&nbsp;₽</p>
+            <a class="pricing-stage__cta" href="contact.html">Обсудить</a>
+          </div>
+
+          <div class="pricing-stage__plate">
+            <ul class="pricing-stage__list">
+              <li>
+                <span class="pricing-stage__num">01</span>
+                <span class="pricing-stage__item">Анализ и брифинг</span>
+              </li>
+              <li>
+                <span class="pricing-stage__num">02</span>
+                <span class="pricing-stage__item">Разработка визуальной концепции</span>
+              </li>
+              <li>
+                <span class="pricing-stage__num">03</span>
+                <span class="pricing-stage__item">Оформление профиля</span>
+              </li>
+              <li>
+                <span class="pricing-stage__num">04</span>
+                <span class="pricing-stage__item">До 6 обложек Highlights</span>
+              </li>
+              <li>
+                <span class="pricing-stage__num">05</span>
+                <span class="pricing-stage__item">Визуал первых 9 публикаций</span>
+              </li>
+              <li>
+                <span class="pricing-stage__num">06</span>
+                <span class="pricing-stage__item">Обложки Reels</span>
+              </li>
+              <li>
+                <span class="pricing-stage__num">07</span>
+                <span class="pricing-stage__item">3 шаблона Stories</span>
+              </li>
             </ul>
-          </article>
-        </div>
-      </section>
-
-      <section class="section section--pad-m">
-        <div class="container" data-appear="slow">
-          <div class="extra-banner">
-            <div>
-              <p class="eyebrow">(Дополнительно)</p>
-              <h2 class="h3">Визуальная система для дальнейшего ведения</h2>
-              <p class="lead">Чтобы ваш Instagram всегда сохранял единый стиль. Если вы планируете вести страницу сами или передать её SMM-специалисту, мы можем дополнительно разработать комплект редактируемых шаблонов.</p>
-            </div>
-            <a class="btn" href="services-templates.html">Обсудить комплект</a>
           </div>
         </div>
       </section>
 
-      <section class="section final section--pad-xl">
-        <div class="container" data-appear>
-          <h2 class="display h1 final__title">Начнём?</h2>
-          <p class="final__text">Ваш профиль — первое впечатление о вашем профессионализме. Мы начинаем с изучения вашего проекта, подробно разбираем пожелания и задачи, разрабатываем визуальную концепцию и согласовываем её с вами.</p>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
+      <section class="final" aria-label="Начать проект">
+        <div class="final__inner">
+          <h2 class="final__title">Начнём?</h2>
+          <p class="final__text" data-manifesto>
+            <span class="word">Ваш</span>
+            <span class="word">профиль</span>
+            <span class="word">—</span>
+            <span class="word">первое</span>
+            <span class="word">впечатление</span>
+            <span class="word">о</span>
+            <span class="word">вашем</span>
+            <span class="word">профессионализме.</span>
+            <span class="word">Мы</span>
+            <span class="word">начинаем</span>
+            <span class="word">с</span>
+            <span class="word">изучения</span>
+            <span class="word">вашего</span>
+            <span class="word">проекта,</span>
+            <span class="word">подробно</span>
+            <span class="word">разбираем</span>
+            <span class="word">пожелания</span>
+            <span class="word">и</span>
+            <span class="word">задачи,</span>
+            <span class="word">разрабатываем</span>
+            <span class="word">визуальную</span>
+            <span class="word">концепцию</span>
+            <span class="word">и</span>
+            <span class="word">согласовываем</span>
+            <span class="word">её</span>
+            <span class="word">с</span>
+            <span class="word">вами.</span>
+          </p>
         </div>
         <div class="marquee" aria-hidden="true">
           <div class="marquee__track">
@@ -243,7 +503,13 @@
 
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
-    <script src="js/polish.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
+    <script src="js/polish.js?v=104" defer></script>
+    <script src="js/motion.js?v=63" defer></script>
+    <script src="js/works-stack.js?v=3" defer></script>
+    <script src="js/process-stage.js?v=7" defer></script>
   </body>
 </html>

@@ -6,47 +6,102 @@
     <meta name="description" content="Работы дизайн-бюро IAM." />
     <title>Работы — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active="works"></header>
+    <header data-chrome="header" data-variant="glass" data-active="works"></header>
     <main id="main">
 
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Работы)</p><h1 class="display h1 page-hero__title">Работы</h1>
-        <p class="page-hero__lead">Примеры визуального стиля в проектах бюро.</p>
-      </div></section>
-      <section class="section section--pad-l"><div class="container">
+      <section class="page-hero">
+        <div class="container" data-appear>
+          <h1 class="page-hero__title" data-motion="heading">Работы</h1>
+          <p class="page-hero__lead" data-motion="text">Реальные проекты бюро: брендинг, визуал и оформление профилей.</p>
+        </div>
+      </section>
+      <section class="works-catalog">
+        <div class="container">
         <div class="filters" data-works-filter data-appear>
           <button class="filter-btn is-active" type="button" data-filter="all">Все</button>
-          <button class="filter-btn" type="button" data-filter="beauty">Красота и здоровье</button>
-          <button class="filter-btn" type="button" data-filter="sport">Спорт</button>
-          <button class="filter-btn" type="button" data-filter="photo">Фото</button>
-          <button class="filter-btn" type="button" data-filter="fashion">Fashion</button>
+          <button class="filter-btn" type="button" data-filter="branding">Branding</button>
+          <button class="filter-btn" type="button" data-filter="art-direction">Art Direction</button>
+          <button class="filter-btn" type="button" data-filter="graphic">Graphic Design</button>
+          <button class="filter-btn" type="button" data-filter="motion">Motion Design</button>
+          <button class="filter-btn" type="button" data-filter="social">Social Media</button>
+          <button class="filter-btn" type="button" data-filter="web">Web Design</button>
         </div>
-        <p class="eyebrow">[ЗАМЕНИТЬ] уточнить фильтры при необходимости</p>
         <div class="works-row" data-appear="slow">
-          <a class="work-card" href="work-case.html" data-work-card data-niche="beauty"><div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div><h2 class="work-card__title">[ЗАМЕНИТЬ] название проекта</h2><p class="work-card__meta">[ЗАМЕНИТЬ] ниша</p></a>
-          <a class="work-card" href="work-case.html" data-work-card data-niche="sport"><div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div><h2 class="work-card__title">[ЗАМЕНИТЬ] короткое имя</h2><p class="work-card__meta">[ЗАМЕНИТЬ] ниша · тип работы</p></a>
-          <a class="work-card" href="work-case.html" data-work-card data-niche="fashion"><div class="photo photo--wide"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div><h2 class="work-card__title">[ЗАМЕНИТЬ] ещё один кейс</h2><p class="work-card__meta">[ЗАМЕНИТЬ]</p></a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="branding">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/veranda.jpg" alt="Veranda" width="1024" height="502" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">Veranda</h2>
+            <p class="work-card__meta">Brand Strategy</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="branding">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/maera.jpg" alt="Maera Jewelry" width="1024" height="516" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">Maera Jewelry</h2>
+            <p class="work-card__meta">Full Branding</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="branding">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/neuro-frame.jpg" alt="Neuro Frame" width="1024" height="517" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">Neuro Frame</h2>
+            <p class="work-card__meta">Visual Identity</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="branding">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/edit-resto.jpg" alt="The Edit Resto" width="1024" height="544" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">The Edit Resto</h2>
+            <p class="work-card__meta">Logo Design</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="art-direction">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/raw-studio.jpg" alt="RAW studio" width="1024" height="498" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">RAW studio</h2>
+            <p class="work-card__meta">Art Direction</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="motion">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/phrase.jpg" alt="Phrase Studios" width="1024" height="592" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">Phrase Studios</h2>
+            <p class="work-card__meta">Motion Graphics</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="graphic">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/nuance.jpg" alt="Nuance" width="1024" height="543" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">Nuance</h2>
+            <p class="work-card__meta">Packaging Design</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="graphic">
+            <div class="photo photo--wide" data-motion="image"><img src="assets/works/soxity.jpg" alt="SOXity" width="1024" height="573" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">SOXity</h2>
+            <p class="work-card__meta">Print Design</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="social">
+            <div class="photo photo--45" data-motion="image"><img src="assets/works/spazio.jpg" alt="SPÁZIO" width="576" height="1024" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">SPÁZIO</h2>
+            <p class="work-card__meta">Social Media Design</p>
+          </a>
+          <a class="work-card" href="work-case.html" data-work-card data-service="web">
+            <div class="photo photo--45" data-motion="image"><img src="assets/works/agency-visual.jpg" alt="Digital Agency Visual" width="734" height="1024" loading="lazy" decoding="async" /></div>
+            <h2 class="work-card__title">Digital Agency Visual</h2>
+            <p class="work-card__meta">Landing Page</p>
+          </a>
         </div>
-      </div></section>
-      <section class="page-cta section--pad-m">
-        <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Хотите такой же уровень визуала</h2>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
         </div>
       </section>
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
     <script src="js/polish.js" defer></script>
-    <script src="js/works-filter.js" defer></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/works-filter.js?v=2" defer></script>
   </body>
 </html>

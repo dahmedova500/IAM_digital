@@ -10,9 +10,8 @@
       btn.classList.toggle("is-active", btn.getAttribute("data-filter") === value);
     });
     cards.forEach((card) => {
-      const niche = card.getAttribute("data-niche") || "";
-      const type = card.getAttribute("data-type") || "";
-      const show = value === "all" || niche === value || type === value;
+      const service = card.getAttribute("data-service") || "";
+      const show = value === "all" || service === value;
       card.classList.toggle("is-hidden", !show);
     });
   };

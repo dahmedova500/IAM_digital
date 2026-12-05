@@ -8,7 +8,7 @@
     name: "Как к вам обращаться?",
     instagram: "Нужен ник в Instagram",
     sphere: "Укажите сферу",
-    need: "Выберите, что нужно",
+    need: "Выберите вариант",
     contact: "Куда написать?",
   };
 
@@ -59,4 +59,9 @@
       if (wrap) wrap.classList.remove("is-invalid");
     });
   });
+
+  const constellation = document.querySelector("[data-constellation]");
+  const sky = document.querySelector("[data-contact-sky]");
+  if (constellation) constellation.classList.add("is-on");
+  if (sky) sky.classList.add("is-on");
 })();

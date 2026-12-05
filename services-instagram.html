@@ -3,52 +3,163 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Комплексное оформление Instagram с нуля, 15 000 ₽." />
+    <meta name="description" content="Комплексное оформление профиля с нуля, 15 000 ₽." />
     <title>Instagram с нуля — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active="services"></header>
-    <main id="main">
+    <header data-chrome="header" data-variant="glass" data-active="services"></header>
+    <main id="main" class="process-page service-detail-page">
 
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Услуга)</p>
-        <h1 class="display h1 page-hero__title">Instagram с нуля</h1>
-        <p class="page-hero__lead">Комплексное оформление. Разработка визуальной концепции и дизайн профиля.</p>
-        <p class="service-card__price">15&nbsp;000&nbsp;₽</p>
-        <div class="page-hero__actions">
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
-          <a class="btn" href="services.html">Все услуги</a>
-        </div>
-      </div></section>
-      <section class="section section--cream section--pad-l"><div class="container" data-appear>
-        <div class="content-block"><h2 class="content-block__title">Для кого подходит</h2><p class="lead">[ЗАМЕНИТЬ] в КП пример только косметолог</p></div>
-        <div class="content-block"><h2 class="content-block__title">Что входит</h2>
-          <div class="process-rows">
-            <div class="process-row"><span class="process-row__num">01</span><div><p class="process-row__title">Анализ и подготовка</p><p class="process-row__text">Подробный бриф. Изучение направления и целевой аудитории. Определение визуального позиционирования. Подбор референсов.</p></div></div>
-            <div class="process-row"><span class="process-row__num">02</span><div><p class="process-row__title">Оформление профиля</p><p class="process-row__text">Разработка аватарки. Оформление шапки профиля. До 6 обложек актуальных Stories.</p></div></div>
-            <div class="process-row"><span class="process-row__num">03</span><div><p class="process-row__title">Визуальная концепция</p><p class="process-row__text">Цветовая палитра. Типографика. Графические элементы. Единая стилистика профиля.</p></div></div>
-            <div class="process-row"><span class="process-row__num">04</span><div><p class="process-row__title">Дизайн контента</p><p class="process-row__text">Визуал первых 9 публикаций. Обложки Reels. 3 шаблона Stories.</p></div></div>
+      <section class="process-faq" aria-label="Instagram с нуля">
+        <div class="process-faq__layout">
+          <div class="process-faq__left" data-appear>
+            <p class="process-faq__label"><span>Услуга</span></p>
+            <div class="process-faq__cluster">
+              <h1 class="process-faq__title">Instagram с нуля</h1>
+              <p class="service-detail__lead">Комплексное оформление. Разработка визуальной концепции и дизайн профиля.</p>
+              <p class="service-detail__price">15&nbsp;000&nbsp;₽</p>
+              <div class="service-detail__actions">
+                <a class="btn btn--solid" href="works.html">Смотреть работы</a>
+                <a class="btn" href="services.html">Все услуги</a>
+              </div>
+
+              <div class="process-path" data-process-path aria-hidden="true">
+                <div class="process-path__node process-path__node--a">
+                  <span class="process-path__glow"></span>
+                  <span class="process-path__star"></span>
+                  <span class="process-path__letter">A</span>
+                </div>
+                <div class="process-path__rail">
+                  <span class="process-path__line"></span>
+                </div>
+                <div class="process-path__node process-path__node--b">
+                  <span class="process-path__glow"></span>
+                  <span class="process-path__star"></span>
+                  <span class="process-path__letter">B</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-faq__right" data-process-accordion>
+            <div class="process-acc is-open" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="true">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">01</span>
+                  Для кого подходит
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel">
+                <p class="process-acc__text">[ЗАМЕНИТЬ] в КП пример только косметолог</p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">02</span>
+                  Анализ и подготовка
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Подробный бриф. Изучение направления и целевой аудитории. Определение визуального позиционирования. Подбор референсов.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">03</span>
+                  Оформление профиля
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Разработка аватарки. Оформление шапки профиля. До 6 обложек актуальных Stories.
+                </p>
+                <p class="process-acc__text"><a class="process-acc__link" href="services-profile.html">Подробнее об оформлении профиля</a></p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">04</span>
+                  Визуальная концепция
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Цветовая палитра. Типографика. Графические элементы. Единая стилистика профиля.
+                </p>
+                <p class="process-acc__text"><a class="process-acc__link" href="services-concept.html">Подробнее о концепции</a></p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">05</span>
+                  Дизайн контента
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Визуал первых 9 публикаций. Обложки Reels. 3 шаблона Stories.
+                </p>
+                <p class="process-acc__text"><a class="process-acc__link" href="services-content.html">Подробнее о дизайне контента</a></p>
+              </div>
+            </div>
+
+            <div class="process-acc" data-appear>
+              <button class="process-acc__btn" type="button" aria-expanded="false">
+                <span class="process-acc__q">
+                  <span class="process-acc__num">06</span>
+                  Что получите в результате
+                </span>
+                <span class="process-acc__icon" aria-hidden="true"></span>
+              </button>
+              <div class="process-acc__panel" hidden>
+                <p class="process-acc__text">
+                  Профиль с единой визуальной концепцией: аватарка, шапка, обложки Highlights, первые 9 публикаций, обложки Reels и 3 шаблона Stories.
+                </p>
+              </div>
+            </div>
+
+            <div class="process-faq__cta">
+              <a class="process-faq__cta-btn" href="contact.html">Заказать оформление</a>
+            </div>
           </div>
         </div>
-        <div class="content-block"><h2 class="content-block__title">Что получите в результате</h2><p class="lead">Профиль с единой визуальной концепцией: аватарка, шапка, обложки Highlights, первые 9 публикаций, обложки Reels и 3 шаблона Stories.</p></div>
-      </div></section>
-      <section class="page-cta section--pad-m">
-        <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Заказать оформление</h2>
-          <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
-        </div>
       </section>
+
     </main>
-    <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
-    <script src="js/polish.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
+    <script src="js/polish.js?v=106" defer></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/process-accordion.js?v=2" defer></script>
   </body>
 </html>

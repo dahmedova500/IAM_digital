@@ -57,11 +57,6 @@ INDEX = f"""
       <section class="hero">
         <div class="container hero__grid">
           <div class="hero__copy" data-appear="fast">
-            <div class="hero__corners">
-              <span class="eyebrow">(Дизайн-бюро)</span>
-              <span class="eyebrow">Instagram с нуля</span>
-              <span class="status"><span class="status__dot" aria-hidden="true"></span> Принимаем проекты</span>
-            </div>
             <h1 class="display h1 text-dual hero__title">
               <span class="is-dim">Instagram,</span> который отражает ваш профессиональный уровень
             </h1>
@@ -98,19 +93,34 @@ INDEX = f"""
       </section>
 
       <section class="section section--cream section--pad-m">
-        <div class="container">
-          <div class="section__head" data-appear>
-            <div>
-              <p class="eyebrow">(Задача)</p>
-              <h2 class="display h2">Что даёт оформление</h2>
-            </div>
-          </div>
-          <div class="task-grid" data-appear="slow">
-            <article class="task-item"><p class="task-item__num">01</p><p class="task-item__text">Формирует профессиональное впечатление о специалисте</p></article>
-            <article class="task-item"><p class="task-item__num">02</p><p class="task-item__text">Выстраивает доверие потенциальных клиентов</p></article>
-            <article class="task-item"><p class="task-item__num">03</p><p class="task-item__text">Эстетично презентует услуги и процедуры</p></article>
-            <article class="task-item"><p class="task-item__num">04</p><p class="task-item__text">Создаёт узнаваемый и целостный образ страницы</p></article>
-          </div>
+        <div class="container outcome">
+          <header class="outcome__head" data-appear>
+            <p class="eyebrow">(Задача)</p>
+            <h2 class="display h2">Что даёт оформление</h2>
+            <p class="outcome__lede">Не декорация ленты — четыре рабочих эффекта профиля.</p>
+          </header>
+          <ol class="outcome-list">
+            <li class="outcome-row">
+              <span class="outcome-row__idx" aria-hidden="true">01</span>
+              <p class="outcome-row__label">Впечатление</p>
+              <p class="outcome-row__text">Формирует профессиональное впечатление о специалисте</p>
+            </li>
+            <li class="outcome-row">
+              <span class="outcome-row__idx" aria-hidden="true">02</span>
+              <p class="outcome-row__label">Доверие</p>
+              <p class="outcome-row__text">Выстраивает доверие потенциальных клиентов</p>
+            </li>
+            <li class="outcome-row">
+              <span class="outcome-row__idx" aria-hidden="true">03</span>
+              <p class="outcome-row__label">Подача</p>
+              <p class="outcome-row__text">Эстетично презентует услуги и процедуры</p>
+            </li>
+            <li class="outcome-row">
+              <span class="outcome-row__idx" aria-hidden="true">04</span>
+              <p class="outcome-row__label">Образ</p>
+              <p class="outcome-row__text">Создаёт узнаваемый и целостный образ страницы</p>
+            </li>
+          </ol>
         </div>
       </section>
 
@@ -118,7 +128,6 @@ INDEX = f"""
         <div class="container">
           <div class="section__head" data-appear>
             <div>
-              <p class="section-num">01 / 04</p>
               <h2 class="display h2">Что входит в работу</h2>
             </div>
           </div>
@@ -128,7 +137,6 @@ INDEX = f"""
               <div class="photo photo--34"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="eyebrow">(Анализ)</p>
               <h3 class="h3">Анализ и подготовка</h3>
               <p class="lead">Подробный бриф. Изучение направления и целевой аудитории. Определение визуального позиционирования. Подбор референсов.</p>
               <a class="btn" href="services-instagram.html">Что входит в оформление</a>
@@ -140,7 +148,6 @@ INDEX = f"""
               <div class="photo photo--45"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="eyebrow">(Профиль)</p>
               <h3 class="h3">Оформление профиля</h3>
               <p class="lead">Разработка аватарки. Оформление шапки профиля. До 6 обложек актуальных Stories.</p>
               <a class="btn" href="services-instagram.html">Смотреть состав</a>
@@ -152,7 +159,6 @@ INDEX = f"""
               <div class="photo photo--11"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="eyebrow">(Концепция)</p>
               <h3 class="h3">Визуальная концепция</h3>
               <p class="lead">Цветовая палитра. Типографика. Графические элементы. Единая стилистика профиля.</p>
               <a class="btn" href="services-instagram.html">Перейти к услуге</a>
@@ -164,7 +170,6 @@ INDEX = f"""
               <div class="photo photo--wide"><span class="photo__ph">[ЗАМЕНИТЬ ФОТО]</span></div>
             </div>
             <div class="split__copy">
-              <p class="eyebrow">(Контент)</p>
               <h3 class="h3">Дизайн контента</h3>
               <p class="lead">Визуал первых 9 публикаций. Обложки Reels. 3 шаблона Stories.</p>
               <a class="btn" href="services-instagram.html">Смотреть состав</a>
@@ -424,7 +429,7 @@ PAGES = {
         <p class="eyebrow">(Процесс)</p><h1 class="display h1 page-hero__title">Как мы работаем</h1>
         <p class="page-hero__lead">От идеи до готового профиля — шесть этапов.</p>
       </div></section>
-      <section class="section section--pad-l"><div class="container" data-appear>
+      <section class="section section--pad-s"><div class="container" data-appear>
         <div class="process-rows">
           <div class="process-row"><span class="process-row__num">01</span><div><p class="process-row__title">Брифинг</p><p class="process-row__text">Знакомство с проектом, задачами и пожеланиями.</p></div></div>
           <div class="process-row"><span class="process-row__num">02</span><div><p class="process-row__title">Анализ</p><p class="process-row__text">Изучение направления и подбор референсов.</p></div></div>
@@ -569,40 +574,7 @@ PAGES = {
 for name, (title, desc, active, main, scripts) in PAGES.items():
     write(name, wrap(title, desc, active, main, scripts))
 
-# ensure services.html from earlier is fine; rebuild it too
-write(
-    "services.html",
-    wrap(
-        "Услуги — IAM. design bureau",
-        "Услуги IAM. design bureau: Instagram с нуля и система шаблонов.",
-        "services",
-        f"""
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Услуги)</p><h1 class="display h1 page-hero__title">Услуги</h1>
-        <p class="page-hero__lead">Визуальное оформление Instagram и система для дальнейшего ведения профиля.</p>
-      </div></section>
-      <section class="section section--pad-m"><div class="container">
-        <div class="service-cards" data-appear>
-          <article class="service-card">
-            <h2 class="service-card__name">Instagram с нуля</h2>
-            <p class="service-card__text">Комплексное оформление: концепция и дизайн профиля</p>
-            <p class="service-card__price">15&nbsp;000&nbsp;₽</p>
-            <a class="btn" href="services-instagram.html">Перейти к услуге</a>
-          </article>
-          <article class="service-card service-card--alt">
-            <p class="eyebrow">(Дополнительно)</p>
-            <h2 class="service-card__name">Система шаблонов</h2>
-            <p class="service-card__text">Редактируемые макеты для самостоятельного ведения профиля</p>
-            <p class="service-card__price">Стоимость определяется индивидуально</p>
-            <a class="btn" href="services-templates.html">Обсудить комплект</a>
-          </article>
-        </div>
-        <p class="eyebrow" data-appear>[ЗАМЕНИТЬ] другие услуги</p>
-      </div></section>
-"""
-        + cta("Готовы обсудить задачу"),
-    ),
-)
+# services.html is hand-authored (svc-* layout); do not overwrite from this script.
 
 # append utility CSS if missing
 css = ROOT / "css" / "home.css"

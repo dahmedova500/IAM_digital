@@ -6,11 +6,16 @@
     <meta name="description" content="FAQ IAM. design bureau." />
     <title>Вопросы и ответы — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -19,28 +24,32 @@
     <main id="main">
 
       <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(FAQ)</p><h1 class="display h1 page-hero__title">Вопросы и ответы</h1>
+<h1 class="display h1 page-hero__title" data-motion="heading">Вопросы и ответы</h1>
       </div></section>
       <section class="section section--pad-m"><div class="container" data-appear>
         <div class="faq-list">
-          <details class="faq-item"><summary>Что нужно от меня?</summary><div class="faq-item__body">Мы начинаем с подробного брифа: знакомимся с проектом, задачами и пожеланиями.</div></details>
-          <details class="faq-item"><summary>Как проходит работа?</summary><div class="faq-item__body">Брифинг → Анализ → Концепция → Согласование → Дизайн → Передача.</div></details>
-          <details class="faq-item"><summary>Можно ли вести профиль самостоятельно после оформления?</summary><div class="faq-item__body">Да. Если вы планируете вести страницу сами или передать её SMM-специалисту, мы можем разработать комплект редактируемых шаблонов.</div></details>
-          <details class="faq-item"><summary>Сколько занимает работа?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
-          <details class="faq-item"><summary>Сколько правок включено?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
-          <details class="faq-item"><summary>Как происходит оплата?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
-          <details class="faq-item"><summary>Можно ли заказать только часть работы?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Что нужно от меня?</summary><div class="faq-item__body">Мы начинаем с подробного брифа: знакомимся с проектом, задачами и пожеланиями.</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Как проходит работа?</summary><div class="faq-item__body">Брифинг → Анализ → Концепция → Согласование → Дизайн → Передача.</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Можно ли вести профиль самостоятельно после оформления?</summary><div class="faq-item__body">Да. Если вы планируете вести страницу сами или передать её SMM-специалисту, мы можем разработать комплект редактируемых шаблонов.</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Сколько занимает работа?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Сколько правок включено?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Как происходит оплата?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
+          <details class="faq-item" data-motion="faq"><summary>Можно ли заказать только часть работы?</summary><div class="faq-item__body">[ЗАМЕНИТЬ]</div></details>
         </div>
       </div></section>
       <section class="page-cta section--pad-m">
         <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Остались вопросы — напишите в брифе</h2>
+          <h2 class="display h2 page-cta__title" data-motion="heading">Остались вопросы — напишите в брифе</h2>
           <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
         </div>
       </section>
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
     <script src="js/polish.js" defer></script>
+    <script src="js/motion.js" defer></script>
   </body>
 </html>

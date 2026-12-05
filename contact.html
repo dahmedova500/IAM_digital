@@ -6,52 +6,226 @@
     <meta name="description" content="Форма брифа IAM. design bureau." />
     <title>Заполнить бриф — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=322" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active="contact"></header>
-    <main id="main">
+    <header data-chrome="header" data-variant="glass" data-active="contact"></header>
+    <main id="main" class="contact-page">
+      <div class="contact-sky" data-contact-sky aria-hidden="true">
+        <span class="contact-star contact-star--soft" style="--x:8%; --y:12%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:22%; --y:7%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:41%; --y:14%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:63%; --y:9%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:81%; --y:16%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:94%; --y:11%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:5%; --y:28%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:18%; --y:36%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:35%; --y:31%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:52%; --y:40%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:71%; --y:33%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:90%; --y:42%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:12%; --y:55%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:28%; --y:62%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:47%; --y:58%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:66%; --y:68%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:84%; --y:57%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:7%; --y:78%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:25%; --y:86%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:44%; --y:81%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:61%; --y:90%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:79%; --y:84%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:96%; --y:76%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:15%; --y:94%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+        <span class="contact-star contact-star--soft" style="--x:92%; --y:94%"><span class="contact-star__glow"></span><span class="contact-star__core"></span></span>
+      </div>
 
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Контакты)</p><h1 class="display h1 page-hero__title">Заполнить бриф</h1>
-        <p class="page-hero__lead">Расскажите о проекте — мы свяжемся и обсудим задачи.</p>
-      </div></section>
-      <section class="section section--pad-l"><div class="container contact-layout">
-        <div data-appear>
-          <div class="form-success" data-brief-success tabindex="-1">
-            <p class="eyebrow">(Отправлено)</p>
-            <h2 class="h3">Спасибо. Мы напишем вам в течение [ЗАМЕНИТЬ].</h2>
-            <a class="btn" href="index.html">На главную</a>
+      <section class="page-hero">
+        <div class="container page-hero__bar">
+          <div class="page-hero__copy" data-contact-enter>
+            <h1 class="page-hero__title">Заполнить бриф</h1>
+            <p class="page-hero__lead">Расскажите о проекте — мы свяжемся и обсудим задачи.</p>
           </div>
-          <form class="brief-form" data-brief-form novalidate>
-            <div class="form-field"><label for="name">Имя</label><input id="name" name="name" type="text" autocomplete="name" data-required /><span class="form-error">Как к вам обращаться?</span></div>
-            <div class="form-field"><label for="instagram">Ник в Instagram</label><input id="instagram" name="instagram" type="text" placeholder="@username" data-required /><span class="form-error">Нужен ник в Instagram</span></div>
-            <div class="form-field"><label for="sphere">Сфера деятельности</label><input id="sphere" name="sphere" type="text" data-required /><span class="form-error">Укажите сферу</span></div>
-            <div class="form-field"><label for="need">Что нужно</label><select id="need" name="need" data-required><option value="">Выберите вариант</option><option>Instagram с нуля</option><option>Система шаблонов</option><option>Другое</option></select><span class="form-error">Выберите, что нужно</span></div>
-            <div class="form-field"><label for="refs">Ссылки на референсы</label><textarea id="refs" name="refs"></textarea></div>
-            <div class="form-field"><label for="deadline">Желаемые сроки</label><input id="deadline" name="deadline" type="text" /></div>
-            <div class="form-field"><label for="contact">Контакт для связи (Telegram / WhatsApp / e-mail)</label><input id="contact" name="contact" type="text" data-required /><span class="form-error">Куда написать?</span></div>
-            <button class="btn btn--solid" type="submit">Отправить</button>
-          </form>
+          <div class="page-hero__chat" data-live-chat data-contact-enter="slow"></div>
         </div>
-        <aside class="aside-box" data-appear="slow">
-          <p class="eyebrow">(Связь)</p>
-          <a href="https://www.instagram.com/iamdsgn_/" target="_blank" rel="noopener noreferrer">Instagram @iamdsgn_</a>
-          <span>[ЗАМЕНИТЬ] мессенджер</span>
-          <span>[ЗАМЕНИТЬ] e-mail</span>
-        </aside>
-      </div></section>
+      </section>
+
+      <section class="section section--pad-l">
+        <div class="container contact-layout">
+          <div data-contact-enter="form">
+            <div class="form-success" data-brief-success tabindex="-1">
+              <p class="eyebrow">(Отправлено)</p>
+              <h2 class="h3">Спасибо. Мы напишем вам в течение [ЗАМЕНИТЬ].</h2>
+              <a class="btn" href="index.html">На главную</a>
+            </div>
+            <form class="brief-form" data-brief-form novalidate>
+              <div class="form-field">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text" autocomplete="name" data-required />
+                <span class="form-error">Как к вам обращаться?</span>
+              </div>
+              <div class="form-field">
+                <label for="instagram">Ник в Instagram</label>
+                <input id="instagram" name="instagram" type="text" placeholder="@username" data-required />
+                <span class="form-error">Нужен ник в Instagram</span>
+              </div>
+              <div class="form-field">
+                <label for="sphere">Сфера деятельности</label>
+                <input id="sphere" name="sphere" type="text" data-required />
+                <span class="form-error">Укажите сферу</span>
+              </div>
+              <div class="form-field form-field--need">
+                <label for="need">Что вас интересует?</label>
+                <select id="need" name="need" data-required>
+                  <option value="">Выберите вариант</option>
+                  <optgroup label="Branding &amp; Identity">
+                    <option>Brand Strategy</option>
+                    <option>Logo Design</option>
+                    <option>Visual Identity</option>
+                    <option>Brandbook</option>
+                    <option>Rebranding</option>
+                    <option>Full Branding</option>
+                  </optgroup>
+                  <optgroup label="Art Direction">
+                    <option>Creative Concept</option>
+                    <option>Art Direction</option>
+                    <option>Art Direction Support</option>
+                  </optgroup>
+                  <optgroup label="Graphic Design">
+                    <option>Print Design</option>
+                    <option>Packaging Design</option>
+                    <option>Digital Materials</option>
+                  </optgroup>
+                  <optgroup label="Motion Design">
+                    <option>Logo Animation</option>
+                    <option>Motion Graphics</option>
+                    <option>Promo Video</option>
+                  </optgroup>
+                  <optgroup label="Social Media Design">
+                    <option>Social Media Concept</option>
+                    <option>Social Media Identity</option>
+                    <option>Social Media Design</option>
+                    <option>Instagram с нуля</option>
+                    <option>Система шаблонов</option>
+                  </optgroup>
+                  <optgroup label="Web Design">
+                    <option>Landing Page</option>
+                    <option>Multi-page Website</option>
+                    <option>E-commerce Design</option>
+                    <option>Marketplace Design</option>
+                  </optgroup>
+                  <option>Другое</option>
+                </select>
+                <span class="form-error">Выберите вариант</span>
+              </div>
+              <div class="form-field">
+                <label for="refs">Ссылки на референсы</label>
+                <textarea id="refs" name="refs"></textarea>
+              </div>
+              <div class="form-field">
+                <label for="deadline">Желаемые сроки</label>
+                <input id="deadline" name="deadline" type="text" />
+              </div>
+              <div class="form-field">
+                <label for="contact">Контакт для связи (Telegram / WhatsApp / e-mail)</label>
+                <input id="contact" name="contact" type="text" data-required />
+                <span class="form-error">Куда написать?</span>
+              </div>
+              <button class="btn btn--solid" type="submit">Отправить</button>
+            </form>
+          </div>
+
+          <aside class="contact-scene" data-contact-enter="slow" aria-hidden="true">
+            <div class="contact-constellation" data-constellation>
+              <!-- Skeleton of IAM. logo as constellation (viewBox matches logo.svg) -->
+              <svg class="contact-constellation__svg" viewBox="0 0 726 285" fill="none" aria-hidden="true">
+                <g class="contact-constellation__lines" stroke="rgba(255,255,255,0.3)" stroke-width="1" stroke-linecap="round">
+                  <!-- I -->
+                  <line pathLength="1" x1="33" y1="20" x2="33" y2="140" />
+                  <line pathLength="1" x1="33" y1="140" x2="33" y2="265" />
+                  <!-- A -->
+                  <line pathLength="1" x1="230" y1="14" x2="135" y2="265" />
+                  <line pathLength="1" x1="230" y1="14" x2="325" y2="265" />
+                  <line pathLength="1" x1="198" y1="168" x2="262" y2="168" />
+                  <!-- M -->
+                  <line pathLength="1" x1="400" y1="16" x2="400" y2="265" />
+                  <line pathLength="1" x1="400" y1="16" x2="488" y2="155" />
+                  <line pathLength="1" x1="575" y1="16" x2="488" y2="155" />
+                  <line pathLength="1" x1="575" y1="16" x2="575" y2="265" />
+                </g>
+              </svg>
+              <!-- I -->
+              <span class="contact-star" style="--x:4.5%; --y:7%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:4.5%; --y:49.1%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:4.5%; --y:93%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <!-- A -->
+              <span class="contact-star" style="--x:31.7%; --y:4.9%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:18.6%; --y:93%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:44.8%; --y:93%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:27.3%; --y:58.9%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:36.1%; --y:58.9%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <!-- M -->
+              <span class="contact-star" style="--x:55.1%; --y:5.6%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:67.2%; --y:54.4%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:79.2%; --y:5.6%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:55.1%; --y:93%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <span class="contact-star" style="--x:79.2%; --y:93%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+              <!-- period -->
+              <span class="contact-star contact-star--dot" style="--x:96.4%; --y:89.5%">
+                <span class="contact-star__glow"></span>
+                <span class="contact-star__core"></span>
+              </span>
+            </div>
+          </aside>
+        </div>
+      </section>
 
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
+    <script src="js/chrome.js?v=24" defer></script>
     <script src="js/polish.js" defer></script>
-    <script src="js/brief-form.js" defer></script>
+    <script src="js/brief-form.js?v=5" defer></script>
   </body>
 </html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Услуга — IAM. design bureau" />
+    <title>Услуга — IAM. design bureau</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <a class="sr-only" href="#main">Перейти к содержанию</a>
+    <header data-chrome="header" data-variant="glass" data-active="services"></header>
+    <main id="main" class="process-page service-detail-page">
+
+      <section class="process-faq" aria-label="Услуга">
+        <div class="process-faq__layout">
+          <div class="process-faq__left" data-appear>
+            <p class="process-faq__label"><span data-service-section>Услуга</span></p>
+            <div class="process-faq__cluster">
+              <h1 class="process-faq__title" data-service-title>Услуга</h1>
+              <p class="service-detail__lead" data-service-lead></p>
+              <p class="service-detail__price" data-service-price></p>
+              <div class="service-detail__actions">
+                <a class="btn btn--solid" href="works.html">Смотреть работы</a>
+                <a class="btn" href="services.html" data-service-back>Все услуги</a>
+              </div>
+
+              <div class="process-path" data-process-path aria-hidden="true">
+                <div class="process-path__node process-path__node--a">
+                  <span class="process-path__glow"></span>
+                  <span class="process-path__star"></span>
+                  <span class="process-path__letter">A</span>
+                </div>
+                <div class="process-path__rail">
+                  <span class="process-path__line"></span>
+                </div>
+                <div class="process-path__node process-path__node--b">
+                  <span class="process-path__glow"></span>
+                  <span class="process-path__star"></span>
+                  <span class="process-path__letter">B</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="process-faq__right" data-process-accordion data-service-accordion>
+            <!-- filled by service-page.js -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/services-catalog.js?v=1"></script>
+    <script src="js/service-page.js?v=1"></script>
+    <script src="js/chrome.js?v=21" defer></script>
+    <script src="js/polish.js?v=106" defer></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/process-accordion.js?v=2" defer></script>
+  </body>
+</html>

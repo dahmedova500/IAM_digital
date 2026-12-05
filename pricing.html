@@ -6,11 +6,16 @@
     <meta name="description" content="Стоимость оформления Instagram в IAM." />
     <title>Стоимость — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -19,16 +24,15 @@
     <main id="main">
 
       <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Стоимость)</p><h1 class="display h1 page-hero__title">Стоимость</h1>
-        <p class="page-hero__lead">Тариф на комплексное оформление Instagram с нуля.</p>
+        <h1 class="display h1 page-hero__title" data-motion="heading">Стоимость</h1>
+        <p class="page-hero__lead" data-motion="text">Тариф на комплексное оформление профиля с нуля.</p>
       </div></section>
       <section class="section section--pad-m"><div class="container" data-appear>
         <article class="price-panel">
-          <p class="eyebrow">(Тариф)</p>
-          <h2 class="h3 price-panel__name">Комплексное оформление Instagram с нуля</h2>
+          <h2 class="h3 price-panel__name">Комплексное оформление профиля с нуля</h2>
           <p class="price-panel__amount">15&nbsp;000&nbsp;₽</p>
           <a class="btn" href="contact.html">Обсудить</a>
-          <ul class="price-panel__list">
+          <ul class="price-panel__list" data-motion="list">
             <li><span>01</span><span>Анализ и брифинг</span></li>
             <li><span>02</span><span>Разработка визуальной концепции</span></li>
             <li><span>03</span><span>Оформление профиля</span></li>
@@ -38,21 +42,25 @@
             <li><span>07</span><span>3 шаблона Stories</span></li>
           </ul>
         </article>
-        <div class="extra-banner">
-          <div><p class="eyebrow">(Дополнительно)</p><h2 class="h3">Система шаблонов</h2><p class="lead">Стоимость определяется индивидуально.</p></div>
+        <aside class="extra-banner" data-appear>
+          <h2 class="extra-banner__title">Система шаблонов</h2>
+          <p class="extra-banner__text">Стоимость определяется индивидуально</p>
           <a class="btn" href="services-templates.html">Обсудить комплект</a>
-        </div>
-        <p class="eyebrow">[ЗАМЕНИТЬ] условия оплаты</p>
+        </aside>
       </div></section>
       <section class="page-cta section--pad-m">
         <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Рассчитаем задачу под ваш запрос</h2>
+          <h2 class="display h2 page-cta__title" data-motion="heading">Рассчитаем задачу под ваш запрос</h2>
           <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
         </div>
       </section>
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
     <script src="js/polish.js" defer></script>
+    <script src="js/motion.js" defer></script>
   </body>
 </html>

@@ -1,6 +1,40 @@
 @font-face {
-  font-family: "JetBrains Mono";
-  src: url("../assets/fonts/JetBrainsMono.ttf") format("truetype");
+  font-family: "Cormorant Fallback";
+  src: local("Times New Roman"), local("Times");
+  size-adjust: 103%;
+  ascent-override: 90%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Inter Fallback";
+  src: local("Segoe UI"), local("Helvetica Neue"), local(Arial);
+  size-adjust: 98%;
+  ascent-override: 95%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/CormorantGaramond-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter Tight";
+  src: url("../assets/fonts/InterTight-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -8,18 +42,46 @@
 
 @font-face {
   font-family: "JetBrains Mono";
-  src: url("../assets/fonts/JetBrainsMono-Italic.ttf") format("truetype");
+  src: url("../assets/fonts/JetBrainsMono-Regular.woff2") format("woff2");
   font-weight: 400;
-  font-style: italic;
+  font-style: normal;
   font-display: swap;
 }
 
+html {
+  --cx: 50%;
+  --cy: 35%;
+  scrollbar-gutter: stable;
+  background-color: #171614;
+  /* Page bloom + soft cursor glow — both on the background, never over UI */
+  background-image:
+    radial-gradient(
+      circle 28rem at var(--cx) var(--cy),
+      rgba(255, 255, 255, 0.09) 0%,
+      rgba(255, 255, 255, 0.045) 28%,
+      rgba(255, 255, 255, 0.018) 52%,
+      rgba(255, 255, 255, 0.006) 72%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 95% 80% at -5% -8%,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.08) 18%,
+      rgba(255, 255, 255, 0.04) 34%,
+      rgba(255, 255, 255, 0.015) 50%,
+      transparent 68%
+    );
+  background-attachment: fixed, fixed;
+  background-repeat: no-repeat, no-repeat;
+  background-size: 100% 100%, 100% 100%;
+}
+
 :root {
-  --bg: #121414;
+  --bg: #171614;
   --fg: #efeee6;
   --cream: #efeee6;
   --offwhite: #fafaf7;
-  --graphite: #121414;
+  --graphite: #171614;
   --muted: rgba(239, 238, 230, 0.45);
   --muted-strong: rgba(239, 238, 230, 0.72);
   --muted-on-light: rgba(18, 20, 20, 0.48);
@@ -30,12 +92,12 @@
   --ghost: rgba(239, 238, 230, 0.1);
   --ghost-dark: rgba(18, 20, 20, 0.08);
 
-  --font-display: "Cormorant Garamond", "Playfair Display", "Times New Roman", Times, serif;
-  --font-body: "Inter Tight", Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Cormorant Garamond", "Cormorant Fallback", "Times New Roman", Times, serif;
+  --font-body: "Inter Tight", "Inter Fallback", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
 
   --pad-x: clamp(1.25rem, 3.5vw, 2.75rem);
-  --section-y: clamp(5.5rem, 12vw, 10rem);
+  --section-y: clamp(2rem, 4.5vw, 3.5rem);
   --container: 92rem;
   --header-h: 5.25rem;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -51,15 +113,11 @@
 }
 
 html {
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   -webkit-text-size-adjust: 100%;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
   *,
   *::before,
   *::after {
@@ -72,7 +130,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
-  background: var(--bg);
+  background: transparent;
   color: var(--fg);
   font-family: var(--font-body);
   font-size: clamp(1rem, 0.96rem + 0.15vw, 1.125rem);
@@ -136,10 +194,47 @@ ol {
   position: fixed;
   inset: 0;
   z-index: 9998;
-  opacity: 0.04;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 180px 180px;
-  mix-blend-mode: soft-light;
+  opacity: 0.045;
+  background-image: url("../assets/noise.png");
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+/* Kept for chrome.js inject — glow itself is on html background */
+.ambient-glow {
+  display: none;
+}
+
+/* Kept only as a hook; glow itself lives on html background */
+.cursor-glow {
+  display: none !important;
+}
+
+@media (pointer: coarse) {
+  .noise {
+    display: none;
+  }
+}
+
+html.is-lite .noise {
+  display: none !important;
+}
+
+html.is-lite .ambient-glow {
+  display: none !important;
+}
+
+@media (pointer: coarse), (prefers-reduced-motion: reduce) {
+  html {
+    background-image: radial-gradient(
+      ellipse 95% 80% at -5% -8%,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.08) 18%,
+      rgba(255, 255, 255, 0.04) 34%,
+      rgba(255, 255, 255, 0.015) 50%,
+      transparent 68%
+    );
+  }
 }
 
 
@@ -176,7 +271,7 @@ ol {
 }
 
 .section--tight {
-  padding-block: clamp(4rem, 8vw, 6.5rem);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
 }
 
 .hairline {
@@ -275,8 +370,11 @@ ol {
   color: var(--muted-on-light);
 }
 
-.text-dual .is-dim {
+.text-dual .is-dim,
+.motion-word--accent {
   color: var(--muted);
+  font-style: italic;
+  font-weight: 400;
 }
 
 .ghost-num {
@@ -342,18 +440,24 @@ ol {
   transition: transform 0.45s var(--ease);
 }
 
-
-.btn:hover,
 .btn:focus-visible {
   color: var(--bg);
   outline: none;
 }
 
-.btn:hover::before,
 .btn:focus-visible::before {
   transform: translateY(0);
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    color: var(--bg);
+  }
+
+  .btn:hover::before {
+    transform: translateY(0);
+  }
+}
 
 .btn--solid {
   background: var(--fg);
@@ -364,9 +468,14 @@ ol {
   background: var(--bg);
 }
 
-.btn--solid:hover,
 .btn--solid:focus-visible {
   color: var(--fg);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .btn--solid:hover {
+    color: var(--fg);
+  }
 }
 
 .section--cream .btn--solid,
@@ -380,16 +489,24 @@ ol {
   background: var(--cream);
 }
 
-.section--cream .btn--solid:hover,
 .section--cream .btn--solid:focus-visible,
-.section--offwhite .btn--solid:hover,
 .section--offwhite .btn--solid:focus-visible {
   color: var(--graphite);
 }
 
-.section--cream .btn:not(.btn--solid):hover,
+@media (hover: hover) and (pointer: fine) {
+  .section--cream .btn--solid:hover,
+  .section--offwhite .btn--solid:hover {
+    color: var(--graphite);
+  }
+
+  .section--cream .btn:not(.btn--solid):hover,
+  .section--offwhite .btn:not(.btn--solid):hover {
+    color: var(--cream);
+  }
+}
+
 .section--cream .btn:not(.btn--solid):focus-visible,
-.section--offwhite .btn:not(.btn--solid):hover,
 .section--offwhite .btn:not(.btn--solid):focus-visible {
   color: var(--cream);
 }
@@ -433,7 +550,17 @@ ol {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: grayscale(1) contrast(1.05);
+  filter: contrast(1.06) brightness(0.97);
+  transition: transform 0.9s var(--ease), filter 0.9s var(--ease);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .work-card:hover .photo img,
+  .split__media:hover .photo img,
+  .hero__visual:hover .photo img {
+    transform: scale(1.03);
+    filter: contrast(1.1) brightness(1);
+  }
 }
 
 .photo__ph {
@@ -480,7 +607,9 @@ ol {
   font-weight: 500;
   letter-spacing: -0.05em;
   line-height: 0.9;
-  margin: 0.75rem 0 1.25rem;
+  /* запас снизу под вынос «5», чтобы не липло к кнопке */
+  margin: 0.75rem 0 2.5rem;
+  padding-bottom: 0.08em;
 }
 
 .price-panel__list {
@@ -518,13 +647,42 @@ ol {
 }
 
 .process-row {
+  position: relative;
   display: grid;
   grid-template-columns: 5.5rem 1fr;
   gap: 1.5rem;
   align-items: baseline;
   padding-block: 2.15rem;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 0;
   transition: transform 0.45s var(--ease), background 0.45s var(--ease), padding 0.45s var(--ease);
+}
+
+.process-row__line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--line);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+.section--cream .process-row__line,
+.section--offwhite .process-row__line {
+  background: var(--line-dark);
+}
+
+.process-row__arrow {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  opacity: 0;
+  transform: translate(0.4rem, -50%);
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
+  color: currentColor;
+  pointer-events: none;
 }
 
 .section--cream .process-row,
@@ -564,6 +722,15 @@ ol {
     background: rgba(239, 238, 230, 0.03);
   }
 
+  .process-row:hover .process-row__num {
+    opacity: 1;
+  }
+
+  .process-row:hover .process-row__arrow {
+    opacity: 1;
+    transform: translate(0, -50%);
+  }
+
   .section--cream .process-row:hover,
   .section--offwhite .process-row:hover {
     background: rgba(18, 20, 20, 0.03);
@@ -574,14 +741,15 @@ ol {
 .split {
   position: relative;
   display: grid;
-  gap: clamp(3.5rem, 9vw, 7rem);
+  gap: clamp(2.5rem, 6vw, 4.5rem);
   align-items: end;
 }
 
 @media (min-width: 900px) {
   .split {
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: clamp(4rem, 10vw, 9rem);
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    gap: clamp(3rem, 7vw, 6rem);
+    align-items: end;
   }
 
   .split--flip {
@@ -596,6 +764,21 @@ ol {
 .split__media {
   position: relative;
   z-index: 1;
+}
+
+.split__media .photo {
+  width: 100%;
+  max-width: min(100%, 22.5rem);
+}
+
+@media (min-width: 900px) {
+  .split:not(.split--flip) .split__media .photo {
+    margin-right: auto;
+  }
+
+  .split--flip .split__media .photo {
+    margin-left: auto;
+  }
 }
 
 .split__ghost {
@@ -649,7 +832,7 @@ ol {
   text-align: center;
   font-family: var(--font-body);
   font-size: clamp(1.65rem, 4.2vw, 3.1rem);
-  font-weight: 450;
+  font-weight: 400;
   letter-spacing: -0.025em;
   line-height: 1.45;
 }

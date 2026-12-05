@@ -3,52 +3,494 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Услуги IAM. design bureau: Instagram с нуля и система шаблонов." />
+    <meta name="description" content="Услуги IAM. design bureau: брендинг, арт-дирекшн, графический и motion-дизайн, соцсети и digital." />
     <title>Услуги — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
     <a class="sr-only" href="#main">Перейти к содержанию</a>
-    <header data-chrome="header" data-active="services"></header>
-    <main id="main">
+    <header data-chrome="header" data-variant="glass" data-active="services"></header>
+    <main id="main" class="services-page">
 
-      <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Услуги)</p><h1 class="display h1 page-hero__title">Услуги</h1>
-        <p class="page-hero__lead">Визуальное оформление Instagram и система для дальнейшего ведения профиля.</p>
-      </div></section>
-      <section class="section section--pad-m"><div class="container">
-        <div class="service-cards" data-appear>
-          <article class="service-card">
-            <h2 class="service-card__name">Instagram с нуля</h2>
-            <p class="service-card__text">Комплексное оформление: концепция и дизайн профиля</p>
-            <p class="service-card__price">15&nbsp;000&nbsp;₽</p>
-            <a class="btn" href="services-instagram.html">Перейти к услуге</a>
-          </article>
-          <article class="service-card service-card--alt">
-            <p class="eyebrow">(Дополнительно)</p>
-            <h2 class="service-card__name">Система шаблонов</h2>
-            <p class="service-card__text">Редактируемые макеты для самостоятельного ведения профиля</p>
-            <p class="service-card__price">Стоимость определяется индивидуально</p>
-            <a class="btn" href="services-templates.html">Обсудить комплект</a>
-          </article>
+      <section class="svc-trust" aria-label="Услуги">
+        <h1 class="svc-trust__label" data-appear>
+          <span>Наши услуги</span>
+        </h1>
+
+        <div class="svc-marquee" data-svc-marquee>
+          <div class="svc-marquee__row" data-dir="1">
+            <div class="svc-marquee__track">
+              <div class="svc-marquee__group">
+                <a class="svc-marquee__name" href="#branding">Branding &amp; Identity</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#art-direction">Art Direction</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#graphic">Graphic Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#branding">Branding &amp; Identity</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#art-direction">Art Direction</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#graphic">Graphic Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#branding">Branding &amp; Identity</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#art-direction">Art Direction</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#graphic">Graphic Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+              </div>
+              <div class="svc-marquee__group" aria-hidden="true">
+                <a class="svc-marquee__name" href="#branding" tabindex="-1">Branding &amp; Identity</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#art-direction" tabindex="-1">Art Direction</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#graphic" tabindex="-1">Graphic Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#branding" tabindex="-1">Branding &amp; Identity</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#art-direction" tabindex="-1">Art Direction</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#graphic" tabindex="-1">Graphic Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#branding" tabindex="-1">Branding &amp; Identity</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#art-direction" tabindex="-1">Art Direction</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#graphic" tabindex="-1">Graphic Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="svc-marquee__row" data-dir="-1">
+            <div class="svc-marquee__track">
+              <div class="svc-marquee__group">
+                <a class="svc-marquee__name" href="#motion">Motion Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#social">Social Media</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#web">Web Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#motion">Motion Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#social">Social Media</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#web">Web Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#motion">Motion Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#social">Social Media</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#web">Web Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+              </div>
+              <div class="svc-marquee__group" aria-hidden="true">
+                <a class="svc-marquee__name" href="#motion" tabindex="-1">Motion Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#social" tabindex="-1">Social Media</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#web" tabindex="-1">Web Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#motion" tabindex="-1">Motion Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#social" tabindex="-1">Social Media</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#web" tabindex="-1">Web Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#motion" tabindex="-1">Motion Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#social" tabindex="-1">Social Media</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+                <a class="svc-marquee__name" href="#web" tabindex="-1">Web Design</a><i class="svc-marquee__sep" aria-hidden="true"></i>
+              </div>
+            </div>
+          </div>
         </div>
-        <p class="eyebrow" data-appear>[ЗАМЕНИТЬ] другие услуги</p>
-      </div></section>
+      </section>
+
+      <!-- 01 Branding -->
+      <section class="svc-dir" id="branding">
+        <div class="container">
+          <header class="svc-dir__head" data-appear>
+            <h2 class="svc-dir__title" data-motion="heading">Branding &amp; Identity</h2>
+            <p class="svc-dir__lead" data-motion="text">От идеи и позиционирования до целостной визуальной системы, которая выделяет бренд среди конкурентов.</p>
+          </header>
+
+          <div class="svc-packs">
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Brand Strategy</h3>
+              <ul class="svc-pack__list">
+                <li>Анализ рынка и конкурентов.</li>
+                <li>Исследование целевой аудитории.</li>
+                <li>Формирование позиционирования.</li>
+                <li>Определение характера и ценностей бренда.</li>
+                <li>Разработка концепции коммуникации.</li>
+              </ul>
+              <p class="svc-pack__price">от 25 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=brand-strategy">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Logo Design</h3>
+              <ul class="svc-pack__list">
+                <li>Изучение задачи и брифа.</li>
+                <li>Разработка визуальной концепции.</li>
+                <li>Создание вариантов логотипа.</li>
+                <li>Доработка выбранного решения.</li>
+                <li>Подготовка финальных файлов.</li>
+              </ul>
+              <p class="svc-pack__price">от 15 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=logo-design">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Visual Identity</h3>
+              <ul class="svc-pack__list">
+                <li>Логотип и его версии.</li>
+                <li>Цветовая система.</li>
+                <li>Типографика.</li>
+                <li>Фирменная графика.</li>
+                <li>Визуальные элементы и носители.</li>
+              </ul>
+              <p class="svc-pack__price">от 50 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=visual-identity">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Brandbook</h3>
+              <ul class="svc-pack__list">
+                <li>Философия и концепция бренда.</li>
+                <li>Правила использования логотипа.</li>
+                <li>Цветовая палитра и типографика.</li>
+                <li>Фирменные графические элементы.</li>
+                <li>Правила оформления носителей.</li>
+                <li>Примеры применения айдентики.</li>
+              </ul>
+              <p class="svc-pack__price">от 50 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=brandbook">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Rebranding</h3>
+              <ul class="svc-pack__list">
+                <li>Анализ существующего бренда.</li>
+                <li>Определение направлений обновления.</li>
+                <li>Цветовая палитра и типографика.</li>
+                <li>Разработка новой визуальной концепции.</li>
+                <li>Обновление логотипа и айдентики.</li>
+                <li>Адаптация визуальной системы.</li>
+              </ul>
+              <p class="svc-pack__price">от 50 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=rebranding">Подробности</a>
+            </article>
+
+            <article class="svc-pack svc-pack--accent" data-appear>
+              <h3 class="svc-pack__title">Full Branding</h3>
+              <ul class="svc-pack__list">
+                <li>Анализ рынка и целевой аудитории.</li>
+                <li>Разработка стратегии и позиционирования.</li>
+                <li>Формирование характера и коммуникации.</li>
+                <li>Создание логотипа и айдентики.</li>
+                <li>Разработка фирменных носителей.</li>
+                <li>Подготовка брендбука.</li>
+              </ul>
+              <p class="svc-pack__price">от 100 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=full-branding">Подробности</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 Art Direction -->
+      <section class="svc-dir svc-dir--alt" id="art-direction">
+        <div class="container">
+          <header class="svc-dir__head" data-appear>
+            <h2 class="svc-dir__title" data-motion="heading">Art Direction</h2>
+            <p class="svc-dir__lead" data-motion="text">От идеи и концепции до целостного визуального результата. Управляем тем, как выглядит и воспринимается проект.</p>
+          </header>
+
+          <div class="svc-packs">
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Разработка креативной концепции</p>
+              <h3 class="svc-pack__title">Creative Concept</h3>
+              <ul class="svc-pack__list">
+                <li>Поиск идеи направления визуала.</li>
+                <li>Разработка moodboard.</li>
+                <li>Подбор референсов и стилистики.</li>
+                <li>Формирование визуальной концепции проекта.</li>
+              </ul>
+              <p class="svc-pack__price">от 20 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=creative-concept">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Art Direction</h3>
+              <ul class="svc-pack__list">
+                <li>Формирование визуального направления.</li>
+                <li>Контроль реализации концепции.</li>
+                <li>Постановка задач дизайнерам и остальным специалистам.</li>
+                <li>Контроль качества визуальных материалов.</li>
+                <li>Координация творческого процесса.</li>
+              </ul>
+              <p class="svc-pack__price">от 30 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=art-direction">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Арт-дирекшн на постоянной основе</p>
+              <h3 class="svc-pack__title">Art Direction Support</h3>
+              <ul class="svc-pack__list">
+                <li>Формирование визуального направления.</li>
+                <li>Контроль реализации концепции.</li>
+                <li>Постановка задач дизайнерам и остальным специалистам.</li>
+                <li>Контроль качества визуальных материалов.</li>
+                <li>Координация творческого процесса.</li>
+              </ul>
+              <p class="svc-pack__price">от 60 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=art-direction-support">Подробности</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 Graphic -->
+      <section class="svc-dir" id="graphic">
+        <div class="container">
+          <header class="svc-dir__head" data-appear>
+            <h2 class="svc-dir__title" data-motion="heading">Graphic Design</h2>
+            <p class="svc-dir__lead" data-motion="text">Создаём визуальные материалы, которые усиливают характер бренда и формируют целостную коммуникацию.</p>
+          </header>
+
+          <div class="svc-packs">
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн печатной продукции</p>
+              <h3 class="svc-pack__title">Print Design</h3>
+              <ul class="svc-pack__list">
+                <li>Визитки и фирменные бланки.</li>
+                <li>Флаеры, листовки и плакаты.</li>
+                <li>Меню и прайс-листы.</li>
+                <li>Каталоги и брошюры.</li>
+                <li>Сертификаты и приглашения.</li>
+              </ul>
+              <p class="svc-pack__price">от 2 500&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=print-design">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн упаковки</p>
+              <h3 class="svc-pack__title">Packaging Design</h3>
+              <ul class="svc-pack__list">
+                <li>Разработка концепции упаковки.</li>
+                <li>Дизайн лицевой и оборотной сторон.</li>
+                <li>Работа с графикой и типографикой.</li>
+                <li>Адаптация макета под технические требования производства.</li>
+              </ul>
+              <p class="svc-pack__price">от 5 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=packaging-design">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Цифровые материалы</p>
+              <h3 class="svc-pack__title">Digital Materials</h3>
+              <ul class="svc-pack__list">
+                <li>Коммерческие предложения.</li>
+                <li>Инфографика.</li>
+                <li>Презентации.</li>
+                <li>PDF-каталоги.</li>
+                <li>Digital-гайды и инструкции.</li>
+              </ul>
+              <p class="svc-pack__price">от 3 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=digital-materials">Подробности</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Motion -->
+      <section class="svc-dir svc-dir--alt" id="motion">
+        <div class="container">
+          <header class="svc-dir__head" data-appear>
+            <h2 class="svc-dir__title" data-motion="heading">Motion Design</h2>
+            <p class="svc-dir__lead" data-motion="text">Оживляем визуальные идеи с помощью движения, создавая выразительную и динамичную коммуникацию бренда.</p>
+          </header>
+
+          <div class="svc-packs">
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Logo Animation</h3>
+              <ul class="svc-pack__list">
+                <li>Разработка концепции анимации.</li>
+                <li>Анимация логотипа и фирменных элементов.</li>
+                <li>Создание заставок и интро.</li>
+                <li>Подготовка финальных видеофайлов.</li>
+              </ul>
+              <p class="svc-pack__price">от 7 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=logo-animation">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Motion Graphics</h3>
+              <ul class="svc-pack__list">
+                <li>Анимация графических элементов.</li>
+                <li>Анимированные посты и Stories.</li>
+                <li>Анимация рекламных макетов.</li>
+                <li>Типографическая анимация.</li>
+                <li>Анимация инфографики.</li>
+              </ul>
+              <p class="svc-pack__price">от 7 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=motion-graphics">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Рекламные ролики</p>
+              <h3 class="svc-pack__title">Promo Video</h3>
+              <ul class="svc-pack__list">
+                <li>Разработка визуальной концепции.</li>
+                <li>Создание анимированных сцен.</li>
+                <li>Motion-дизайн и визуальные эффекты.</li>
+                <li>Монтаж и звуковое сопровождение.</li>
+              </ul>
+              <p class="svc-pack__price">от 10 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=promo-video">Подробности</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05 Social -->
+      <section class="svc-dir" id="social">
+        <div class="container">
+          <header class="svc-dir__head" data-appear>
+            <h2 class="svc-dir__title" data-motion="heading">Social Media Design</h2>
+            <p class="svc-dir__lead" data-motion="text">Визуальная коммуникация бренда в социальных сетях, которая формирует узнаваемость и усиливает его характер.</p>
+          </header>
+
+          <div class="svc-packs">
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Визуальная концепция</p>
+              <h3 class="svc-pack__title">Social Media Concept</h3>
+              <ul class="svc-pack__list">
+                <li>Анализ визуального позиционирования.</li>
+                <li>Разработка moodboard.</li>
+                <li>Подбор стилистики и референсов.</li>
+                <li>Формирование визуального направления аккаунта.</li>
+              </ul>
+              <p class="svc-pack__price">от 15 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=social-media-concept">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <h3 class="svc-pack__title">Social Media Identity</h3>
+              <ul class="svc-pack__list">
+                <li>Разработка визуальной концепции.</li>
+                <li>Оформление профиля.</li>
+                <li>Создание системы шаблонов.</li>
+                <li>Дизайн основных форматов контента.</li>
+                <li>Формирование единого визуального стиля.</li>
+              </ul>
+              <p class="svc-pack__price">от 30 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=social-media-identity">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн контента</p>
+              <h3 class="svc-pack__title">Social Media Design</h3>
+              <ul class="svc-pack__list">
+                <li>Дизайн постов и каруселей.</li>
+                <li>Оформление Stories.</li>
+                <li>Обложки Reels.</li>
+                <li>Дизайн рекламных материалов.</li>
+                <li>Разработка шаблонов.</li>
+              </ul>
+              <p class="svc-pack__price">Индивидуально</p>
+              <a class="svc-pack__cta" href="service.html?s=social-media-design">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Комплексное оформление</p>
+              <h3 class="svc-pack__title">Instagram с нуля</h3>
+              <ul class="svc-pack__list">
+                <li>Анализ и брифинг.</li>
+                <li>Визуальная концепция.</li>
+                <li>Оформление профиля (аватарка, шапка, Highlights).</li>
+                <li>Дизайн контента и шаблонов Stories.</li>
+              </ul>
+              <p class="svc-pack__price">от 15 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="services-instagram.html">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Для самостоятельного ведения</p>
+              <h3 class="svc-pack__title">Система шаблонов</h3>
+              <ul class="svc-pack__list">
+                <li>Информационные и экспертные посты.</li>
+                <li>Карусели.</li>
+                <li>Услуги и процедуры.</li>
+                <li>Отзывы клиентов.</li>
+                <li>Stories и обложки Reels.</li>
+              </ul>
+              <p class="svc-pack__price">Индивидуально</p>
+              <a class="svc-pack__cta" href="services-templates.html">Подробности</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 Web -->
+      <section class="svc-dir svc-dir--alt" id="web">
+        <div class="container">
+          <header class="svc-dir__head" data-appear>
+            <h2 class="svc-dir__title" data-motion="heading">Web Design</h2>
+            <p class="svc-dir__lead" data-motion="text">Проектируем цифровые пространства, в которых эстетика сочетается с удобством и функциональностью.</p>
+          </header>
+
+          <div class="svc-packs">
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн лендинга</p>
+              <h3 class="svc-pack__title">Landing Page</h3>
+              <ul class="svc-pack__list">
+                <li>Разработка визуальной концепции.</li>
+                <li>Проектирование структуры страницы.</li>
+                <li>Разработка UI-дизайна.</li>
+                <li>Адаптация под устройства.</li>
+                <li>Подготовка макетов к разработке.</li>
+              </ul>
+              <p class="svc-pack__price">от 20 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=landing-page">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн многостраничного сайта</p>
+              <h3 class="svc-pack__title">Multi-page Website</h3>
+              <ul class="svc-pack__list">
+                <li>Проектирование структуры сайта.</li>
+                <li>Разработка UI/UX-концепции.</li>
+                <li>Разработка адаптивных версий.</li>
+                <li>Подготовка макетов к разработке.</li>
+              </ul>
+              <p class="svc-pack__price">от 40 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=multi-page-website">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн интернет-магазина</p>
+              <h3 class="svc-pack__title">E-commerce Design</h3>
+              <ul class="svc-pack__list">
+                <li>Проектирование структуры магазина.</li>
+                <li>Дизайн каталога и карточек товаров.</li>
+                <li>Разработка корзины и оформления заказа.</li>
+                <li>Адаптация под устройства.</li>
+              </ul>
+              <p class="svc-pack__price">от 50 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=ecommerce-design">Подробности</a>
+            </article>
+
+            <article class="svc-pack" data-appear>
+              <p class="svc-pack__sub">Дизайн для маркетплейсов</p>
+              <h3 class="svc-pack__title">Marketplace Design</h3>
+              <ul class="svc-pack__list">
+                <li>Дизайн карточек товаров.</li>
+                <li>Инфографика для карточек.</li>
+                <li>Дизайн главных и дополнительных изображений.</li>
+                <li>Оформление витрин магазинов.</li>
+                <li>Rich-контент.</li>
+              </ul>
+              <p class="svc-pack__price">от 3 000&nbsp;₽</p>
+              <a class="svc-pack__cta" href="service.html?s=marketplace-design">Подробности</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section class="page-cta section--pad-m">
         <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Готовы обсудить задачу</h2>
+          <h2 class="page-cta__title" data-motion="heading">Расскажите о проекте</h2>
           <a class="btn btn--solid" href="contact.html">Заполнить бриф</a>
         </div>
       </section>
     </main>
     <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
-    <script src="js/polish.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
+    <script src="js/polish.js?v=106" defer></script>
+    <script src="js/motion.js" defer></script>
   </body>
 </html>

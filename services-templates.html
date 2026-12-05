@@ -6,11 +6,16 @@
     <meta name="description" content="Редактируемые шаблоны для ведения Instagram." />
     <title>Система шаблонов — IAM. design bureau</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter+Tight:wght@400;450;500&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/design-system.css?v=11" />
-    <link rel="stylesheet" href="css/home.css?v=11" />
+    <link rel="preload" href="assets/fonts/CormorantGaramond-Medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/design-system.css?v=61" />
+    <link rel="stylesheet" href="css/home.css?v=311" />
+    <script>
+      document.documentElement.classList.add("js-ready");
+      window.__iamJsReadyTimer = window.setTimeout(function () {
+        document.documentElement.classList.remove("js-ready");
+      }, 2000);
+    </script>
+    <noscript><style>html.js-ready [data-motion]{opacity:1!important;transform:none!important}</style></noscript>
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -19,24 +24,26 @@
     <main id="main">
 
       <section class="page-hero"><div class="container" data-appear>
-        <p class="eyebrow">(Услуга)</p>
-        <h1 class="display h1 page-hero__title">Визуальная система для дальнейшего ведения</h1>
-        <p class="page-hero__lead">Чтобы ваш Instagram всегда сохранял единый стиль. Если вы планируете вести страницу сами или передать её SMM-специалисту, мы можем дополнительно разработать комплект редактируемых шаблонов.</p>
+<h1 class="display h1 page-hero__title" data-motion="heading">Визуальная система для дальнейшего ведения</h1>
+        <p class="page-hero__lead" data-motion="text">Чтобы ваш Instagram всегда сохранял единый стиль. Если вы планируете вести страницу сами или передать её SMM-специалисту, мы можем дополнительно разработать комплект редактируемых шаблонов.</p>
         <div class="page-hero__actions"><a class="btn btn--solid" href="contact.html">Обсудить комплект</a></div>
       </div></section>
       <section class="section section--pad-m"><div class="container split-page" data-appear>
-        <div><h2 class="content-block__title">Возможный состав</h2><ul class="bullet-list"><li>Информационные публикации</li><li>Экспертные посты</li><li>Карусели</li><li>Услуги и процедуры</li><li>Отзывы клиентов</li><li>Stories: анонсы, новости, экспертный контент</li><li>Обложки Reels</li></ul></div>
-        <div><h2 class="content-block__title">В результате вы получите</h2><ul class="bullet-list"><li>Готовую систему шаблонов в едином стиле</li><li>Редактируемые макеты для самостоятельного использования</li><li>Возможность создавать публикации без дизайна с нуля</li><li>Сохранение целостности профиля независимо от того, кто ведёт страницу</li><li>Основу для дальнейшего развития визуальной коммуникации</li></ul><p class="lead">Состав и стоимость комплекта определяются индивидуально.</p></div>
+        <div><h2 class="content-block__title">Возможный состав</h2><ul class="bullet-list" data-motion="list"><li>Информационные публикации</li><li>Экспертные посты</li><li>Карусели</li><li>Услуги и процедуры</li><li>Отзывы клиентов</li><li>Stories: анонсы, новости, экспертный контент</li><li>Обложки Reels</li></ul></div>
+        <div><h2 class="content-block__title">В результате вы получите</h2><ul class="bullet-list" data-motion="list"><li>Готовую систему шаблонов в едином стиле</li><li>Редактируемые макеты для самостоятельного использования</li><li>Возможность создавать публикации без дизайна с нуля</li><li>Сохранение целостности профиля независимо от того, кто ведёт страницу</li><li>Основу для дальнейшего развития визуальной коммуникации</li></ul><p class="lead" data-motion="text">Состав и стоимость комплекта определяются индивидуально.</p></div>
       </div></section>
       <section class="page-cta section--pad-m">
         <div class="container" data-appear>
-          <h2 class="display h2 page-cta__title">Соберём комплект под ваш профиль</h2>
+          <h2 class="display h2 page-cta__title" data-motion="heading">Соберём комплект под ваш профиль</h2>
           <a class="btn btn--solid" href="contact.html">Обсудить комплект</a>
         </div>
       </section>
     </main>
-    <footer data-chrome="footer"></footer>
-    <script src="js/chrome.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js" defer></script>
+    <script src="js/chrome.js?v=21" defer></script>
     <script src="js/polish.js" defer></script>
+    <script src="js/motion.js" defer></script>
   </body>
 </html>
