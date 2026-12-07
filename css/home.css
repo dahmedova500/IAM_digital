@@ -5936,6 +5936,15 @@ html.is-preloading body {
   }
 }
 
+.about-split__lead {
+  margin: 1.25rem 0 0;
+  max-width: 28rem;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.62);
+}
+
 .about-split__heading {
   margin: 0;
   font-family: var(--font-body);
@@ -6115,6 +6124,18 @@ html.is-preloading body {
   background: var(--cream);
   color: rgba(18, 20, 20, 0.55);
   font-size: clamp(0.7rem, 1vw, 0.85rem);
+}
+
+.team-acc__layer img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 72%;
+}
+
+.team-acc__layer--bw img {
+  filter: grayscale(1) contrast(1.04);
 }
 
 .team-acc__rail {
