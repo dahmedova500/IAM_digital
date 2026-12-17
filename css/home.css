@@ -185,7 +185,7 @@
 @media (min-width: 1024px) {
   .site-header--glass .site-header__inner {
     position: relative;
-    justify-content: flex-end;
+    justify-content: space-between;
   }
 
   .site-header--glass .nav-desktop {
@@ -201,7 +201,6 @@
 @media (max-width: 1023px) {
   .site-header--glass .logo {
     --logo-h: 1.55rem;
-    margin-left: auto;
   }
 
   .site-header--glass .site-header__inner {
