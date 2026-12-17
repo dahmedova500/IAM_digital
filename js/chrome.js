@@ -10,15 +10,15 @@
     `<a href="${item.href}"${active === item.key ? ' aria-current="page"' : ""}>${item.label}</a>`;
 
   const headerHTML = (active, variant) => {
-    const logoSrc = "assets/logo.svg?v=11";
+    const logoSrc = "assets/header-mark.png?v=1";
     return `
     <div class="container site-header__inner">
-      <a class="logo" href="index.html" aria-label="IAM. design bureau — на главную">
-        <img src="${logoSrc}" alt="I AM." width="726" height="285" />
-      </a>
       <nav class="nav-desktop" aria-label="Основное меню">
         ${navItems.map((item) => link(item, active)).join("")}
       </nav>
+      <a class="logo" href="index.html" aria-label="IAM. design bureau — на главную">
+        <img src="${logoSrc}" alt="" width="300" height="95" />
+      </a>
       <a class="btn header-cta" href="contact.html">Обсудить проект</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
         <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>

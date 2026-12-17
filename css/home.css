@@ -94,14 +94,14 @@
 }
 
 .site-header--glass .logo img {
-  height: 1.7rem;
+  height: var(--logo-h, 1.7rem);
   width: auto;
   max-width: none;
   flex-shrink: 0;
 }
 
 .site-header--glass.is-solid .logo {
-  width: calc(1.7rem * 726.21 / 285 + 0.35rem);
+  width: calc(var(--logo-h, 1.7rem) * 300 / 95 + 0.35rem);
   opacity: 1;
   transform: translate3d(0, 0, 0);
   pointer-events: auto;
@@ -183,20 +183,25 @@
 }
 
 @media (min-width: 1024px) {
+  .site-header--glass .site-header__inner {
+    position: relative;
+    justify-content: flex-end;
+  }
+
   .site-header--glass .nav-desktop {
-    flex: 1;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    flex: none;
     justify-content: center;
     gap: clamp(1.25rem, 2.2vw, 2.35rem);
   }
 }
 
 @media (max-width: 1023px) {
-  .site-header--glass .logo img {
-    height: 1.55rem;
-  }
-
-  .site-header--glass.is-solid .logo {
-    width: calc(1.55rem * 726.21 / 285 + 0.35rem);
+  .site-header--glass .logo {
+    --logo-h: 1.55rem;
+    margin-left: auto;
   }
 
   .site-header--glass .site-header__inner {
