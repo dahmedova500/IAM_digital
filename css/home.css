@@ -590,8 +590,20 @@ body.nav-open {
   fill: #fff;
 }
 
+.hero-stage__line {
+  margin: clamp(1.1rem, 2.4vh, 1.65rem) 0 0;
+  max-width: 14em;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(2.2rem, 4.8vw, 3.85rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: #fff;
+  text-wrap: balance;
+}
+
 .hero-stage__lead {
-  margin: clamp(1.35rem, 3.2vh, 2rem) 0 0;
+  margin: clamp(1.15rem, 2.4vh, 1.6rem) 0 0;
   max-width: 40rem;
   font-family: var(--font-body);
   font-weight: 400;
@@ -4733,6 +4745,7 @@ body.nav-open {
 .js-ready [data-motion="hero"]:not(.is-motion-done) .hero__lead,
 .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__brand,
 .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__eyebrow,
+.js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__line,
 .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__lead,
 .js-ready [data-motion="hero"]:not(.is-motion-done) .actions .btn,
 .js-ready [data-motion="hero"]:not(.is-motion-done) .hero__visual {
@@ -4742,6 +4755,7 @@ body.nav-open {
 .js-ready [data-motion="hero"].is-motion-done .hero__lead,
 .js-ready [data-motion="hero"].is-motion-done .hero-stage__brand,
 .js-ready [data-motion="hero"].is-motion-done .hero-stage__eyebrow,
+.js-ready [data-motion="hero"].is-motion-done .hero-stage__line,
 .js-ready [data-motion="hero"].is-motion-done .hero-stage__lead,
 .js-ready [data-motion="hero"].is-motion-done .actions .btn,
 .js-ready [data-motion="hero"].is-motion-done .hero__visual {
@@ -4760,7 +4774,8 @@ html.is-preloading body {
   .js-ready [data-motion="hero"]:not(.is-motion-done) .hero__lead,
   .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__brand,
   .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__eyebrow,
-  .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__lead,
+  .js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__line,
+.js-ready [data-motion="hero"]:not(.is-motion-done) .hero-stage__lead,
   .js-ready [data-motion="hero"]:not(.is-motion-done) .actions .btn,
   .js-ready [data-motion="hero"]:not(.is-motion-done) .hero__visual,
   .js-ready [data-motion="text"]:not(.is-motion-done),
