@@ -593,11 +593,12 @@ body.nav-open {
 .hero-stage__line {
   margin: clamp(1.1rem, 2.4vh, 1.65rem) 0 0;
   max-width: 16em;
-  font-family: var(--font-body);
-  font-weight: 500;
-  font-size: clamp(1.85rem, 3.6vw, 2.85rem);
-  line-height: 1.12;
-  letter-spacing: -0.035em;
+  font-family: "Code Pro Bold", var(--font-body);
+  font-weight: 400;
+  font-synthesis: none;
+  font-size: clamp(1.7rem, 3.2vw, 2.55rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
   color: #fff;
   text-wrap: balance;
 }

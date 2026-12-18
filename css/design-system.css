@@ -48,6 +48,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Code Pro Bold";
+  src: url("../assets/fonts/CodePro-Bold.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 html {
   --cx: 50%;
   --cy: 35%;
