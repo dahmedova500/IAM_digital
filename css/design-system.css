@@ -49,8 +49,8 @@
 }
 
 @font-face {
-  font-family: "Code Pro Bold";
-  src: url("../assets/fonts/CodePro-Bold.otf") format("opentype");
+  font-family: "Code Pro";
+  src: url("../assets/fonts/CodePro.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
